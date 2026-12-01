@@ -19,7 +19,7 @@ name: CI Pipeline
 on:
   push:
     branches:
-      - "**"
+      - master   # other branches are checked through their pull request, which never publishes
   pull_request:
     branches:
       - "**"
@@ -315,14 +315,14 @@ jobs:
       # From here on, a pull request only builds the reports: it never touches gh-pages.
       # only the hub page template, in its own folder so the downloaded reports are not touched
       - name: Checkout hub page template
-        if: github.event_name != 'pull_request' && needs.offline-checks.outputs.canary != 'true'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master' && needs.offline-checks.outputs.canary != 'true'
         uses: actions/checkout@v7
         with:
           sparse-checkout: .github/pages
           path: source
 
       - name: Checkout gh-pages
-        if: github.event_name != 'pull_request'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
         uses: actions/checkout@v7
         with:
           clean: false
@@ -331,14 +331,14 @@ jobs:
 
       # canary/ is kept, so a normal run does not delete the last canary reports
       - name: Clean gh-pages
-        if: github.event_name != 'pull_request' && needs.offline-checks.outputs.canary != 'true'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master' && needs.offline-checks.outputs.canary != 'true'
         shell: pwsh
         run: |
           Get-ChildItem -Path gh-pages -Force | Where-Object { $_.Name -notin '.git', 'canary' } | Remove-Item -Recurse -Force
 
       # A canary run publishes to canary/ only. The real reports and index.html stay as they are.
       - name: Assemble canary reports
-        if: github.event_name != 'pull_request' && needs.offline-checks.outputs.canary == 'true'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master' && needs.offline-checks.outputs.canary == 'true'
         shell: pwsh
         run: |
           if (Test-Path gh-pages/canary) { Remove-Item -Recurse -Force gh-pages/canary }
@@ -350,7 +350,7 @@ jobs:
           Copy-Item -Recurse -Force "allure-report" "gh-pages/canary/allure-report"
 
       - name: Assemble published site
-        if: github.event_name != 'pull_request' && needs.offline-checks.outputs.canary != 'true'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master' && needs.offline-checks.outputs.canary != 'true'
         shell: pwsh
         run: |
           $run = "run_$env:RUN_TIMESTAMP"
@@ -380,7 +380,7 @@ jobs:
           Set-Content -Path gh-pages/index.html -Value $page
 
       - name: Deploy
-        if: github.event_name != 'pull_request'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
         shell: pwsh
         working-directory: gh-pages
         run: |
@@ -439,7 +439,7 @@ jobs:
 
           # The hub page is only published by a push or a manual run, and a canary run does not replace it.
           reportLine=""
-          if [ "$EVENT" != "pull_request" ] && [ "$CANARY" != "true" ]; then
+          if [ "$EVENT" != "pull_request" ] && [ "$BRANCH" = "master" ] && [ "$CANARY" != "true" ]; then
             reportLine=$(printf '\n%s' "[Report hub]($HUB_URL)")
           fi
 

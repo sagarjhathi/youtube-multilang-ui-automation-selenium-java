@@ -105,6 +105,7 @@ public class GenericUtility extends BasePage {
 
 		boolean runForAllLanguages = ConfigManager.getBoolean("runForAllLanguages" + suffix, false);
 		int languageCount = ConfigManager.getInt("languageCount" + suffix, 5);
+		requireAtLeastOne("languageCount" + suffix, languageCount);
 
 		// the count is a number of languages and row 0 of the sheets is the header, so one more row is read
 		return countToRun(isCron, runForAllLanguages, languageCount + 1, fullRowCount);
@@ -123,8 +124,16 @@ public class GenericUtility extends BasePage {
 
 		boolean runForAllLocations = ConfigManager.getBoolean("runForAllLocations" + suffix, false);
 		int locationCount = ConfigManager.getInt("locationCount" + suffix, 5);
+		requireAtLeastOne("locationCount" + suffix, locationCount);
 
 		return countToRun(isCron, runForAllLocations, locationCount, fullRowCount);
+	}
+
+	/** A count of 0 or less would run no items and the test would pass having checked nothing. */
+	private void requireAtLeastOne(String key, int count) {
+		if (count < 1) {
+			throw new IllegalArgumentException("Setting '" + key + "' must be at least 1 but is " + count);
+		}
 	}
 
 	/**

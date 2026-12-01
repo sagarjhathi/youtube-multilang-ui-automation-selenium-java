@@ -131,8 +131,8 @@ This project demonstrates:
 
 ### CI/CD & DevOps
 - **GitHub Actions**
-  - Push
-  - Pull Request
+  - Push to `master`
+  - Pull Request (builds the reports, never publishes)
   - Manual dispatch
   - Nightly CRON
   - Four parallel shards (`side-menu-expanded`, `side-menu-collapsed`, `settings-region`, `global-filter`) + a single `publish` job

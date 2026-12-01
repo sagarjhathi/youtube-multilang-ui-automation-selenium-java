@@ -66,10 +66,14 @@ public class ConfigManager {
 
 	    public static int getInt(String key, int defaultValue) {
 	        String v = get(key);
-	        try { 
-	            return (v == null || v.isBlank()) ? defaultValue : Integer.parseInt(v.trim()); 
-	        } catch (NumberFormatException e) {
+	        if (v == null || v.isBlank()) {
 	            return defaultValue;
+	        }
+	        try {
+	            return Integer.parseInt(v.trim());
+	        } catch (NumberFormatException e) {
+	            // a typo must not quietly run with the default
+	            throw new IllegalArgumentException("Setting '" + key + "' must be a whole number but is '" + v + "'");
 	        }
 	    }
 	    

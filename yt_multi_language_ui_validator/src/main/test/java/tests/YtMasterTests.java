@@ -7,6 +7,7 @@ import org.apache.logging.log4j.Logger;
 import org.apache.logging.log4j.ThreadContext;
 import org.apache.poi.openxml4j.exceptions.InvalidFormatException;
 import org.openqa.selenium.WebElement;
+import org.testng.SkipException;
 import org.testng.annotations.Test;
 import org.testng.asserts.SoftAssert;
 import main.java.yt_multi_lang_ui_validator.base.BaseTest;
@@ -565,8 +566,8 @@ public class YtMasterTests extends BaseTest{
 		int start = firstHalf ? 0 : middle;
 		int end = firstHalf ? middle : total;
 		if(start >= end) {
-			log.info("[{}] Country codes, {} half: no locations ({} in total)", testName, firstHalf ? "first" : "second", total);
-			return;
+			// a skip shows in the results (the hub's red box lists it as not passed); a bare return would count as a pass that checked nothing
+			throw new SkipException("Country codes, " + (firstHalf ? "first" : "second") + " half: no locations (" + total + " in total)");
 		}
 		log.info("[{}] Country codes, {} half: locations {} to {} of {}", testName, firstHalf ? "first" : "second", start, end-1, total);
 
