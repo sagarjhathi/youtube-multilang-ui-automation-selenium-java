@@ -129,6 +129,21 @@ public class GenericUtility extends BasePage {
 		return countToRun(isCron, runForAllLocations, locationCount, fullRowCount);
 	}
 
+	/**
+	 * The rows {start, endExclusive} of one half of the location list for a run of "count" locations.
+	 * The split is at the real middle of the whole list (the same split the country test names use), not at the
+	 * middle of the count. So a small count still takes locations from BOTH halves of the real list: each half
+	 * gets its share of the count, taken from the start of that half.
+	 */
+	public static int[] locationRange(boolean firstHalf, int count, int totalLocations) {
+		int middle = (totalLocations + 1) / 2;
+		int firstHalfCount = (count + 1) / 2;
+		if (firstHalf) {
+			return new int[] { 0, Math.min(firstHalfCount, middle) };
+		}
+		return new int[] { middle, Math.min(middle + (count - firstHalfCount), totalLocations) };
+	}
+
 	/** A count of 0 or less would run no items and the test would pass having checked nothing. */
 	private void requireAtLeastOne(String key, int count) {
 		if (count < 1) {

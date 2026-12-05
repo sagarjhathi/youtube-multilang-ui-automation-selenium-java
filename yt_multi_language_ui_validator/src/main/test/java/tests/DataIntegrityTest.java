@@ -13,6 +13,7 @@ import org.testng.Assert;
 import org.testng.annotations.Test;
 import main.java.yt_multi_lang_ui_validator.fileReader.DataSheets;
 import main.java.yt_multi_lang_ui_validator.fileReader.SheetLookup;
+import main.java.yt_multi_lang_ui_validator.utilities.GenericUtility;
 
 /**
  * Offline checks (no browser) that the data sheets agree with each other. LanguagesList.xlsx is the master list;
@@ -135,6 +136,42 @@ public class DataIntegrityTest {
 			Assert.assertTrue(source.contains("public void " + name + "("),
 					"YtMasterTests.java has no test '" + name + "': the country sheet (" + DataSheets.countries().source() + ") or the middle of the list changed, rename the country test");
 		}
+	}
+
+	/**
+	 * D7: a small location count takes locations from BOTH halves of the real country list. The second half starts at
+	 * the real middle (Lithuania), not at the middle of the count.
+	 */
+	@Test
+	public void locationRangeSplitsTheRealList() throws IOException {
+		List<String> countries = DataSheets.countries().names();
+		int total = countries.size();
+		int middle = (total + 1) / 2;
+
+		// the full run: the same two halves as the test names
+		Assert.assertEquals(GenericUtility.locationRange(true, total, total), new int[] { 0, middle });
+		Assert.assertEquals(GenericUtility.locationRange(false, total, total), new int[] { middle, total });
+		Assert.assertEquals(countries.get(0), "Algeria");
+		Assert.assertEquals(countries.get(middle - 1), "Liechtenstein");
+		Assert.assertEquals(countries.get(middle), "Lithuania");
+		Assert.assertEquals(countries.get(total - 1), "Zimbabwe");
+
+		// count 10: five from the start of each half
+		Assert.assertEquals(GenericUtility.locationRange(true, 10, total), new int[] { 0, 5 });
+		Assert.assertEquals(GenericUtility.locationRange(false, 10, total), new int[] { middle, middle + 5 });
+
+		// count 7: the first half gets the extra one
+		Assert.assertEquals(GenericUtility.locationRange(true, 7, total), new int[] { 0, 4 });
+		Assert.assertEquals(GenericUtility.locationRange(false, 7, total), new int[] { middle, middle + 3 });
+
+		// count 1: the second half is empty (the test skips it)
+		Assert.assertEquals(GenericUtility.locationRange(true, 1, total), new int[] { 0, 1 });
+		int[] empty = GenericUtility.locationRange(false, 1, total);
+		Assert.assertTrue(empty[0] >= empty[1], "second half must be empty for count 1");
+
+		// a count above the list never goes past the end
+		Assert.assertEquals(GenericUtility.locationRange(false, 500, total)[1], total);
+		Assert.assertEquals(GenericUtility.locationRange(true, 500, total)[1], middle);
 	}
 
 	/** A country name as written in a method name: no spaces. */

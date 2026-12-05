@@ -195,7 +195,7 @@ The framework adapts based on trigger source:
 
 | Trigger Type | Behavior |
 |-------------|---------|
-| Push / PR | Reduced: first 10 languages and 10 locations |
+| Push / PR | Reduced: first 10 languages and 10 locations (each country-code test checks the first locations of its OWN half of the list: 5 + 5 for a count of 10) |
 | Nightly CRON | Full language & region validation (53 languages, 111 locations) |
 | Manual / local | Reduced by default; override with `-D` flags (`-DrunForAllLanguages=true -DrunForAllLocations=true` runs everything) |
 

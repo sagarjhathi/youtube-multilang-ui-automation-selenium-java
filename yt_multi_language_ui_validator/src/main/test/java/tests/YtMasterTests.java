@@ -561,15 +561,16 @@ public class YtMasterTests extends BaseTest{
 
 
 
-		int total = genericUtility.locationCountToRun(locationListSize);
-		int middle = (total + 1) / 2;
-		int start = firstHalf ? 0 : middle;
-		int end = firstHalf ? middle : total;
+		int toCheck = genericUtility.locationCountToRun(locationListSize);
+		// a small count is a sample from the START of each half of the real list
+		int[] range = GenericUtility.locationRange(firstHalf, toCheck, locationListSize);
+		int start = range[0];
+		int end = range[1];
 		if(start >= end) {
 			// a skip shows in the results (the hub's red box lists it as not passed); a bare return would count as a pass that checked nothing
-			throw new SkipException("Country codes, " + (firstHalf ? "first" : "second") + " half: no locations (" + total + " in total)");
+			throw new SkipException("Country codes, " + (firstHalf ? "first" : "second") + " half: no locations (" + toCheck + " to check)");
 		}
-		log.info("[{}] Country codes, {} half: locations {} to {} of {}", testName, firstHalf ? "first" : "second", start, end-1, total);
+		log.info("[{}] Country codes, {} half: locations {} to {} ({} to check, {} on the page)", testName, firstHalf ? "first" : "second", start, end-1, toCheck, locationListSize);
 
 
 
