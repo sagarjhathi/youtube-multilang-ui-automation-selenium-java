@@ -163,6 +163,102 @@ public class AcceptedSideMenuTextsTest {
 		assertRejected("Afrikaans", afrikaans("YouTube Premium Regstreeks"));
 	}
 
+	// E) alternative words written inline as {usual || other}
+
+	@Test
+	public void inlineAlternativesGiveEveryVersionUsualFirst() {
+		List<String[]> versions = GenericUtility.expandAlternatives("{Ev || Əsas səhifə} Shorts {A || B || C}");
+		List<String> texts = new ArrayList<>();
+		for (String[] version : versions) {
+			texts.add(version[0]);
+		}
+		Assert.assertEquals(texts, List.of("Ev Shorts A", "Ev Shorts B", "Ev Shorts C", "Əsas səhifə Shorts A", "Əsas səhifə Shorts B", "Əsas səhifə Shorts C"));
+		Assert.assertEquals(versions.get(0)[1], "word=Ev word=A");
+	}
+
+	@Test
+	public void aTextWithoutAGroupIsUnchanged() {
+		// {slot} has no "||" inside, so it is a placeholder and not a group of alternatives
+		List<String[]> versions = GenericUtility.expandAlternatives("Home {slot} Kids");
+		Assert.assertEquals(versions.size(), 1);
+		Assert.assertEquals(versions.get(0)[0], "Home {slot} Kids");
+	}
+
+	@Test
+	public void emptyOrRepeatedOptionsAreRejectedAtLoad() {
+		Assert.expectThrows(IllegalArgumentException.class, () -> GenericUtility.expandAlternatives("{Ev || } Shorts"));
+		Assert.expectThrows(IllegalArgumentException.class, () -> GenericUtility.expandAlternatives("{Ev || Ev} Shorts"));
+	}
+
+	@Test
+	public void collapsedMenuAcceptsTheUsualAndTheOtherWordOnly() {
+		List<String[]> accepted = GenericUtility.acceptedCollapsedTexts("{Ev || Əsas səhifə} Shorts Abunəliklər Siz");
+		Assert.assertEquals(GenericUtility.indexOfAcceptedText(accepted, "Ev Shorts Abunəliklər Siz"), 0);
+		Assert.assertEquals(GenericUtility.indexOfAcceptedText(accepted, "Əsas səhifə Shorts Abunəliklər Siz"), 1);
+		// a third word, or a change elsewhere in the text, is still wrong
+		Assert.assertEquals(GenericUtility.indexOfAcceptedText(accepted, "Ana səhifə Shorts Abunəliklər Siz"), -1);
+		Assert.assertEquals(GenericUtility.indexOfAcceptedText(accepted, "Ev Shorts Abunəliklər"), -1);
+		Assert.assertEquals(GenericUtility.indexOfAcceptedText(accepted, "Ev Əsas səhifə Shorts Abunəliklər Siz"), -1);
+	}
+
+	@Test
+	public void collapsedMenuIsNotStrippedOfKeywords() {
+		// the collapsed menu is compared as shown: "YouTube Music" must not be dropped from the expected text
+		List<String[]> accepted = GenericUtility.acceptedCollapsedTexts("Home YouTube Music Shorts");
+		Assert.assertEquals(GenericUtility.indexOfAcceptedText(accepted, "Home Shorts"), -1);
+		Assert.assertEquals(GenericUtility.indexOfAcceptedText(accepted, "Home YouTube Music Shorts"), 0);
+	}
+
+	@Test
+	public void inlineWordsAndPlaceholdersCombine() {
+		Map<String, List<String>> options = new LinkedHashMap<>();
+		options.put("slot", GenericUtility.splitOptions("Live || (none)"));
+		options.put("premium", GenericUtility.splitOptions("YouTube Premium"));
+		List<String[]> accepted = GenericUtility.acceptedSideMenuTexts("{Ev || Əsas səhifə} Shorts {slot} {premium} Kids", options);
+		Assert.assertEquals(accepted.size(), 4);
+		Assert.assertEquals(GenericUtility.indexOfAcceptedText(accepted, "Ev Shorts Live YouTube Premium Kids"), 0);
+		Assert.assertTrue(GenericUtility.indexOfAcceptedText(accepted, "Əsas səhifə Shorts YouTube Premium Kids") > 0);
+		Assert.assertEquals(GenericUtility.indexOfAcceptedText(accepted, "Ana Shorts Live YouTube Premium Kids"), -1);
+	}
+
+	@Test
+	public void everyCollapsedRowExpandsWithoutLeftoverBraces() throws java.io.IOException {
+		main.java.yt_multi_lang_ui_validator.fileReader.SheetLookup sheet = main.java.yt_multi_lang_ui_validator.fileReader.DataSheets.sideMenuCollapsed();
+		Assert.assertFalse(sheet.names().isEmpty(), "no rows in the collapsed sheet");
+		for (String language : sheet.names()) {
+			for (String[] version : GenericUtility.acceptedCollapsedTexts(sheet.get(language).get("Expected Text"))) {
+				Assert.assertFalse(version[0].contains("{") || version[0].contains("}") || version[0].contains("||"), language + ": group left in " + version[0]);
+			}
+		}
+	}
+
+	// F) the real Azerbaijani rows: Home is shown as "Ev" or as "Əsas səhifə" (run #683)
+
+	private static final String AZERBAIJANI = "Azərbaycan";
+	private static final String HOME_OLD = "Ev";
+	private static final String HOME_NEW = "Əsas səhifə";
+
+	@Test
+	public void azerbaijaniExpandedAcceptsBothHomeWordsOnly() {
+		String usual = acceptedByLanguage.get(AZERBAIJANI).get(0)[0];
+		Assert.assertTrue(usual.startsWith(HOME_OLD + " "), "the usual version starts with the old word: " + usual);
+		String rest = usual.substring(HOME_OLD.length());
+		assertAllowed(AZERBAIJANI, HOME_OLD + rest);
+		assertAllowed(AZERBAIJANI, HOME_NEW + rest);
+		assertRejected(AZERBAIJANI, "Ana səhifə" + rest);
+		assertRejected(AZERBAIJANI, HOME_OLD + " " + HOME_NEW + rest);
+	}
+
+	@Test
+	public void azerbaijaniCollapsedAcceptsBothHomeWordsOnly() throws java.io.IOException {
+		String base = main.java.yt_multi_lang_ui_validator.fileReader.DataSheets.sideMenuCollapsed().get(AZERBAIJANI).get("Expected Text");
+		List<String[]> accepted = GenericUtility.acceptedCollapsedTexts(base);
+		String rest = accepted.get(0)[0].substring(HOME_OLD.length());
+		Assert.assertEquals(GenericUtility.indexOfAcceptedText(accepted, HOME_OLD + rest), 0);
+		Assert.assertEquals(GenericUtility.indexOfAcceptedText(accepted, HOME_NEW + rest), 1);
+		Assert.assertEquals(GenericUtility.indexOfAcceptedText(accepted, "Ana səhifə" + rest), -1);
+	}
+
 	// D) the data of all rows
 
 	@Test
@@ -182,7 +278,8 @@ public class AcceptedSideMenuTextsTest {
 			}
 
 			List<String[]> accepted = acceptedByLanguage.get(language);
-			int expectedCount = GenericUtility.splitOptions(slotCells.get(row)).size() * GenericUtility.splitOptions(premiumCells.get(row)).size();
+			int expectedCount = GenericUtility.splitOptions(slotCells.get(row)).size() * GenericUtility.splitOptions(premiumCells.get(row)).size()
+					* GenericUtility.expandAlternatives(bases.get(row)).size();
 			Assert.assertEquals(accepted.size(), expectedCount, language + ": number of allowed texts");
 			for (int first = 0; first < accepted.size(); first++) {
 				Assert.assertFalse(accepted.get(first)[0].contains("{"), language + ": placeholder left unfilled in " + accepted.get(first)[0]);
