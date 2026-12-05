@@ -1,0 +1,676 @@
+11:38:55 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - No existing WebDriver found for current thread. Initializing a new ChromeDriver...
+11:38:59 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - WebDriverManager: chromedriver setup OK
+11:39:08 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - ChromeDriver initialized successfully for thread: 36
+11:39:08 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - SafeActions initialized with driver ChromeDriver: chrome on windows (2bc08fe5b4488657fd581a1fbb68f225)
+11:39:08 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Initialized YtLandingPage with driver: ChromeDriver: chrome on windows (2bc08fe5b4488657fd581a1fbb68f225)
+11:39:08 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - SafeActions initialized with driver ChromeDriver: chrome on windows (2bc08fe5b4488657fd581a1fbb68f225)
+11:39:09 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Execution is Not CRON Job Hence referring to normal keys from UtilData
+11:39:09 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Row count is == 11
+11:39:19 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Opened YouTube landing page.
+11:39:19 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Clicking settings ellipses button...
+11:39:19 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:20 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:20 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Clicking language dropdown...
+11:39:20 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+11:39:21 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+11:39:22 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Looking for language element with name: Afrikaans
+11:39:22 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Afrikaans']
+11:39:22 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Afrikaans']
+11:39:25 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is closed, opening it...
+11:39:25 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:25 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:26 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Getting the setting ellipses options
+11:39:26 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-multi-page-menu-renderer
+11:39:26 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-multi-page-menu-renderer
+11:39:26 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is open, closing it...
+11:39:26 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:26 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:28 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : AFRIKAANS
+Input Text        : Jou data in YouTube
+Voorkoms: Lig
+Vertoontaal:
+Afrikaans
+Beperkmodus: Af
+Ligging:
+Verenigde State
+Kortpadsleutels
+Instellings
+Hulp
+Stuur terugvoer Jou data in YouTube
+Voorkoms: Lig
+Vertoontaal:
+Afrikaans
+Beperkmodus: Af
+Ligging:
+Verenigde State
+Kortpadsleutels
+Instellings
+Hulp
+Stuur terugvoer Jou data in YouTube
+Voorkoms: Lig
+Vertoontaal:
+Afrikaans
+Beperkmodus: Af
+Ligging:
+Verenigde State
+Kortpadsleutels
+Instellings
+Hulp
+Stuur terugvoer Jou data in YouTube
+Voorkoms: Lig
+Vertoontaal:
+Afrikaans
+Beperkmodus: Af
+Ligging:
+Verenigde State
+Kortpadsleutels
+Instellings
+Hulp
+Stuur terugvoer
+========================================
+11:39:28 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - readHtmlLang() - locating <html> and reading lang property
+11:39:28 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Language attribute read: af-ZA
+11:39:28 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Language check | Afrikaans | match | lang 'af-ZA' = 'af-ZA' | detection AFRIKAANS = AFRIKAANS
+11:39:28 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is closed, opening it...
+11:39:28 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:28 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:29 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Clicking language dropdown...
+11:39:29 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+11:39:29 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+11:39:29 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Looking for language element with name: Azərbaycan
+11:39:29 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Azərbaycan']
+11:39:30 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Azərbaycan']
+11:39:36 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is closed, opening it...
+11:39:36 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:36 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:37 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Getting the setting ellipses options
+11:39:37 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-multi-page-menu-renderer
+11:39:37 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-multi-page-menu-renderer
+11:39:37 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is open, closing it...
+11:39:37 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:38 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:38 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : AZERBAIJANI
+Input Text        : YouTube Datanız
+Görünüş: Açıq
+Displey dili:
+azərbaycan
+Limitli Rejim: Deaktiv
+Məkan:
+Amerika Birləşmiş Ştatları
+Klaviatura qısayolları
+Ayarlar
+Yardım
+Rəy göndərin YouTube Datanız
+Görünüş: Açıq
+Displey dili:
+azərbaycan
+Limitli Rejim: Deaktiv
+Məkan:
+Amerika Birləşmiş Ştatları
+Klaviatura qısayolları
+Ayarlar
+Yardım
+Rəy göndərin YouTube Datanız
+Görünüş: Açıq
+Displey dili:
+azərbaycan
+Limitli Rejim: Deaktiv
+Məkan:
+Amerika Birləşmiş Ştatları
+Klaviatura qısayolları
+Ayarlar
+Yardım
+Rəy göndərin YouTube Datanız
+Görünüş: Açıq
+Displey dili:
+azərbaycan
+Limitli Rejim: Deaktiv
+Məkan:
+Amerika Birləşmiş Ştatları
+Klaviatura qısayolları
+Ayarlar
+Yardım
+Rəy göndərin
+========================================
+11:39:38 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - readHtmlLang() - locating <html> and reading lang property
+11:39:38 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Language attribute read: az-Latn-AZ
+11:39:38 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Language check | Azərbaycan | match | lang 'az-Latn-AZ' = 'az-Latn-AZ' | detection AZERBAIJANI = AZERBAIJANI
+11:39:38 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is closed, opening it...
+11:39:38 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:39 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:40 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Clicking language dropdown...
+11:39:40 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+11:39:41 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+11:39:41 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Looking for language element with name: Bahasa Indonesia
+11:39:41 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Bahasa Indonesia']
+11:39:42 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Bahasa Indonesia']
+11:39:44 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is closed, opening it...
+11:39:44 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:44 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:45 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Getting the setting ellipses options
+11:39:45 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-multi-page-menu-renderer
+11:39:45 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-multi-page-menu-renderer
+11:39:45 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is open, closing it...
+11:39:45 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:46 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:46 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : INDONESIAN
+Input Text        : Data Anda di YouTube
+Tampilan: Terang
+Bahasa tampilan:
+Indonesia
+Mode Terbatas: Nonaktif
+Lokasi:
+Amerika Serikat
+Pintasan keyboard
+Setelan
+Bantuan
+Kirim masukan Data Anda di YouTube
+Tampilan: Terang
+Bahasa tampilan:
+Indonesia
+Mode Terbatas: Nonaktif
+Lokasi:
+Amerika Serikat
+Pintasan keyboard
+Setelan
+Bantuan
+Kirim masukan Data Anda di YouTube
+Tampilan: Terang
+Bahasa tampilan:
+Indonesia
+Mode Terbatas: Nonaktif
+Lokasi:
+Amerika Serikat
+Pintasan keyboard
+Setelan
+Bantuan
+Kirim masukan Data Anda di YouTube
+Tampilan: Terang
+Bahasa tampilan:
+Indonesia
+Mode Terbatas: Nonaktif
+Lokasi:
+Amerika Serikat
+Pintasan keyboard
+Setelan
+Bantuan
+Kirim masukan
+========================================
+11:39:46 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - readHtmlLang() - locating <html> and reading lang property
+11:39:46 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Language attribute read: id-ID
+11:39:46 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Language check | Bahasa Indonesia | match | lang 'id-ID' = 'id-ID' | detection INDONESIAN = INDONESIAN
+11:39:46 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is closed, opening it...
+11:39:46 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:46 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:47 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Clicking language dropdown...
+11:39:47 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+11:39:47 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+11:39:48 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Looking for language element with name: Bosanski
+11:39:48 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Bosanski']
+11:39:48 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Bosanski']
+11:39:51 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is closed, opening it...
+11:39:51 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:51 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:53 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Getting the setting ellipses options
+11:39:53 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-multi-page-menu-renderer
+11:39:53 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-multi-page-menu-renderer
+11:39:53 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is open, closing it...
+11:39:53 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:53 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:53 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : BOSNIAN
+Input Text        : Vaši podaci na YouTubeu
+Izgled: svijetla tema
+Jezik prikaza:
+bosanski
+Ograničeni način rada: isključeno
+Lokacija:
+Sjedinjene Američke Države
+Prečice na tastaturi
+Postavke
+Pomoć
+Pošaljite povratne informacije Vaši podaci na YouTubeu
+Izgled: svijetla tema
+Jezik prikaza:
+bosanski
+Ograničeni način rada: isključeno
+Lokacija:
+Sjedinjene Američke Države
+Prečice na tastaturi
+Postavke
+Pomoć
+Pošaljite povratne informacije Vaši podaci na YouTubeu
+Izgled: svijetla tema
+Jezik prikaza:
+bosanski
+Ograničeni način rada: isključeno
+Lokacija:
+Sjedinjene Američke Države
+Prečice na tastaturi
+Postavke
+Pomoć
+Pošaljite povratne informacije Vaši podaci na YouTubeu
+Izgled: svijetla tema
+Jezik prikaza:
+bosanski
+Ograničeni način rada: isključeno
+Lokacija:
+Sjedinjene Američke Države
+Prečice na tastaturi
+Postavke
+Pomoć
+Pošaljite povratne informacije
+========================================
+11:39:53 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - readHtmlLang() - locating <html> and reading lang property
+11:39:53 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Language attribute read: bs-Latn-BA
+11:39:53 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Language check | Bosanski | match | lang 'bs-Latn-BA' = 'bs-Latn-BA' | detection BOSNIAN = BOSNIAN
+11:39:54 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is closed, opening it...
+11:39:54 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:54 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:54 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Clicking language dropdown...
+11:39:54 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+11:39:54 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+11:39:55 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Looking for language element with name: Català
+11:39:55 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Català']
+11:39:55 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Català']
+11:39:56 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is closed, opening it...
+11:39:56 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:57 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:57 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Getting the setting ellipses options
+11:39:57 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-multi-page-menu-renderer
+11:39:57 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-multi-page-menu-renderer
+11:39:58 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is open, closing it...
+11:39:58 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:58 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:59 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : CATALAN
+Input Text        : Les teves dades a YouTube
+Aparença: clar
+Idioma visible:
+català
+Mode restringit: desactivat
+Ubicació:
+Estats Units
+Tecles de drecera
+Configuració
+Ajuda
+Envia comentaris Les teves dades a YouTube
+Aparença: clar
+Idioma visible:
+català
+Mode restringit: desactivat
+Ubicació:
+Estats Units
+Tecles de drecera
+Configuració
+Ajuda
+Envia comentaris Les teves dades a YouTube
+Aparença: clar
+Idioma visible:
+català
+Mode restringit: desactivat
+Ubicació:
+Estats Units
+Tecles de drecera
+Configuració
+Ajuda
+Envia comentaris Les teves dades a YouTube
+Aparença: clar
+Idioma visible:
+català
+Mode restringit: desactivat
+Ubicació:
+Estats Units
+Tecles de drecera
+Configuració
+Ajuda
+Envia comentaris
+========================================
+11:39:59 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - readHtmlLang() - locating <html> and reading lang property
+11:39:59 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Language attribute read: ca-ES
+11:39:59 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Language check | Català | match | lang 'ca-ES' = 'ca-ES' | detection CATALAN = CATALAN
+11:40:00 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is closed, opening it...
+11:40:00 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:00 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:01 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Clicking language dropdown...
+11:40:01 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+11:40:01 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+11:40:01 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Looking for language element with name: Dansk
+11:40:01 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Dansk']
+11:40:01 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Dansk']
+11:40:03 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is closed, opening it...
+11:40:03 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:03 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:04 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Getting the setting ellipses options
+11:40:04 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-multi-page-menu-renderer
+11:40:04 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-multi-page-menu-renderer
+11:40:04 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is open, closing it...
+11:40:04 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:05 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:05 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : DANISH
+Input Text        : Dine data på YouTube
+Udseende: Lyst
+Visningssprog:
+dansk
+Begrænset tilstand: Fra
+Lokation:
+USA
+Tastaturgenveje
+Indstillinger
+Hjælp
+Send feedback Dine data på YouTube
+Udseende: Lyst
+Visningssprog:
+dansk
+Begrænset tilstand: Fra
+Lokation:
+USA
+Tastaturgenveje
+Indstillinger
+Hjælp
+Send feedback Dine data på YouTube
+Udseende: Lyst
+Visningssprog:
+dansk
+Begrænset tilstand: Fra
+Lokation:
+USA
+Tastaturgenveje
+Indstillinger
+Hjælp
+Send feedback Dine data på YouTube
+Udseende: Lyst
+Visningssprog:
+dansk
+Begrænset tilstand: Fra
+Lokation:
+USA
+Tastaturgenveje
+Indstillinger
+Hjælp
+Send feedback
+========================================
+11:40:05 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - readHtmlLang() - locating <html> and reading lang property
+11:40:05 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Language attribute read: da-DK
+11:40:05 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Language check | Dansk | match | lang 'da-DK' = 'da-DK' | detection DANISH = DANISH
+11:40:05 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is closed, opening it...
+11:40:05 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:05 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:06 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Clicking language dropdown...
+11:40:06 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+11:40:06 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+11:40:06 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Looking for language element with name: Deutsch
+11:40:06 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Deutsch']
+11:40:07 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Deutsch']
+11:40:09 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is closed, opening it...
+11:40:09 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:10 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:11 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Getting the setting ellipses options
+11:40:11 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-multi-page-menu-renderer
+11:40:11 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-multi-page-menu-renderer
+11:40:11 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is open, closing it...
+11:40:11 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:11 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:11 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : GERMAN
+Input Text        : Meine Daten auf YouTube
+Darstellung: Hell
+Anzeigesprache:
+Deutsch
+Eingeschränkter Modus: Deaktiviert
+Ort:
+USA
+Tastenkombinationen
+Einstellungen
+Hilfe
+Feedback senden Meine Daten auf YouTube
+Darstellung: Hell
+Anzeigesprache:
+Deutsch
+Eingeschränkter Modus: Deaktiviert
+Ort:
+USA
+Tastenkombinationen
+Einstellungen
+Hilfe
+Feedback senden Meine Daten auf YouTube
+Darstellung: Hell
+Anzeigesprache:
+Deutsch
+Eingeschränkter Modus: Deaktiviert
+Ort:
+USA
+Tastenkombinationen
+Einstellungen
+Hilfe
+Feedback senden Meine Daten auf YouTube
+Darstellung: Hell
+Anzeigesprache:
+Deutsch
+Eingeschränkter Modus: Deaktiviert
+Ort:
+USA
+Tastenkombinationen
+Einstellungen
+Hilfe
+Feedback senden
+========================================
+11:40:11 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - readHtmlLang() - locating <html> and reading lang property
+11:40:11 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Language attribute read: de-DE
+11:40:11 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Language check | Deutsch | match | lang 'de-DE' = 'de-DE' | detection GERMAN = GERMAN
+11:40:11 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is closed, opening it...
+11:40:11 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:11 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:12 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Clicking language dropdown...
+11:40:12 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+11:40:12 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+11:40:13 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Looking for language element with name: Eesti
+11:40:13 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Eesti']
+11:40:13 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Eesti']
+11:40:14 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is closed, opening it...
+11:40:14 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:14 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:16 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Getting the setting ellipses options
+11:40:16 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-multi-page-menu-renderer
+11:40:16 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-multi-page-menu-renderer
+11:40:17 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is open, closing it...
+11:40:17 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:17 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:17 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : ESTONIAN
+Input Text        : Teie andmed YouTube'is
+Välimus: hele
+Kuvamiskeel:
+eesti
+Piiratud režiim: väljas
+Asukoht:
+Ameerika Ühendriigid
+Klaviatuuri otseteed
+Seaded
+Abi
+Tagasiside saatmine Teie andmed YouTube'is
+Välimus: hele
+Kuvamiskeel:
+eesti
+Piiratud režiim: väljas
+Asukoht:
+Ameerika Ühendriigid
+Klaviatuuri otseteed
+Seaded
+Abi
+Tagasiside saatmine Teie andmed YouTube'is
+Välimus: hele
+Kuvamiskeel:
+eesti
+Piiratud režiim: väljas
+Asukoht:
+Ameerika Ühendriigid
+Klaviatuuri otseteed
+Seaded
+Abi
+Tagasiside saatmine Teie andmed YouTube'is
+Välimus: hele
+Kuvamiskeel:
+eesti
+Piiratud režiim: väljas
+Asukoht:
+Ameerika Ühendriigid
+Klaviatuuri otseteed
+Seaded
+Abi
+Tagasiside saatmine
+========================================
+11:40:17 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - readHtmlLang() - locating <html> and reading lang property
+11:40:18 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Language attribute read: et-EE
+11:40:18 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Language check | Eesti | match | lang 'et-EE' = 'et-EE' | detection ESTONIAN = ESTONIAN
+11:40:18 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is closed, opening it...
+11:40:18 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:18 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:19 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Clicking language dropdown...
+11:40:19 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+11:40:19 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+11:40:20 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Looking for language element with name: English (India)
+11:40:20 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='English (India)']
+11:40:20 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='English (India)']
+11:40:21 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is closed, opening it...
+11:40:21 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:21 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:22 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Getting the setting ellipses options
+11:40:22 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-multi-page-menu-renderer
+11:40:22 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-multi-page-menu-renderer
+11:40:22 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is open, closing it...
+11:40:22 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:22 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:22 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : ENGLISH
+Input Text        : Your data in YouTube
+Appearance: Light
+Display language:
+English (India)
+Restricted Mode: Off
+Location:
+United States
+Keyboard shortcuts
+Settings
+Help
+Send feedback Your data in YouTube
+Appearance: Light
+Display language:
+English (India)
+Restricted Mode: Off
+Location:
+United States
+Keyboard shortcuts
+Settings
+Help
+Send feedback Your data in YouTube
+Appearance: Light
+Display language:
+English (India)
+Restricted Mode: Off
+Location:
+United States
+Keyboard shortcuts
+Settings
+Help
+Send feedback Your data in YouTube
+Appearance: Light
+Display language:
+English (India)
+Restricted Mode: Off
+Location:
+United States
+Keyboard shortcuts
+Settings
+Help
+Send feedback
+========================================
+11:40:22 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - readHtmlLang() - locating <html> and reading lang property
+11:40:22 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Language attribute read: en-IN
+11:40:22 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Language check | English (India) | match | lang 'en-IN' = 'en-IN' | detection ENGLISH = ENGLISH
+11:40:22 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is closed, opening it...
+11:40:22 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:22 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:23 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Clicking language dropdown...
+11:40:23 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+11:40:23 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+11:40:23 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Looking for language element with name: English (UK)
+11:40:23 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='English (UK)']
+11:40:23 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='English (UK)']
+11:40:25 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is closed, opening it...
+11:40:25 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:25 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:26 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Getting the setting ellipses options
+11:40:26 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-multi-page-menu-renderer
+11:40:26 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-multi-page-menu-renderer
+11:40:26 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is open, closing it...
+11:40:26 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:26 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:26 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : ENGLISH
+Input Text        : Your data in YouTube
+Appearance: Light
+Display language:
+British English
+Restricted Mode: Off
+Location:
+United States
+Keyboard shortcuts
+Settings
+Help
+Send feedback Your data in YouTube
+Appearance: Light
+Display language:
+British English
+Restricted Mode: Off
+Location:
+United States
+Keyboard shortcuts
+Settings
+Help
+Send feedback Your data in YouTube
+Appearance: Light
+Display language:
+British English
+Restricted Mode: Off
+Location:
+United States
+Keyboard shortcuts
+Settings
+Help
+Send feedback Your data in YouTube
+Appearance: Light
+Display language:
+British English
+Restricted Mode: Off
+Location:
+United States
+Keyboard shortcuts
+Settings
+Help
+Send feedback
+========================================
+11:40:26 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - readHtmlLang() - locating <html> and reading lang property
+11:40:26 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Language attribute read: en-GB
+11:40:26 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Language check | English (UK) | match | lang 'en-GB' = 'en-GB' | detection ENGLISH = ENGLISH
+11:40:26 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Settings menu is closed, opening it...
+11:40:26 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:27 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:40:27 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - Clicking language dropdown...
+11:40:27 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+11:40:27 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+11:40:27 [TestNG-test-Yt Master Tests-3] INFO  verifyingSettingsMenuLanguage_11-38-55 - [verifyingSettingsMenuLanguage_11-38-55] Summary | passed 10 of 10

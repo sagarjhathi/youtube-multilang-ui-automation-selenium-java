@@ -1,0 +1,332 @@
+11:38:49 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - No existing WebDriver found for current thread. Initializing a new ChromeDriver...
+11:38:52 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - WebDriverManager: chromedriver setup OK
+11:39:01 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - ChromeDriver initialized successfully for thread: 34
+11:39:01 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - SafeActions initialized with driver ChromeDriver: chrome on windows (eb881e5170d15830828c1ecea2a452b3)
+11:39:01 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Initialized YtLandingPage with driver: ChromeDriver: chrome on windows (eb881e5170d15830828c1ecea2a452b3)
+11:39:01 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - SafeActions initialized with driver ChromeDriver: chrome on windows (eb881e5170d15830828c1ecea2a452b3)
+11:39:02 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Execution is Not CRON Job Hence referring to normal keys from UtilData
+11:39:02 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Row count is == 11
+11:39:05 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Opened YouTube landing page.
+11:39:05 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking left ellipses in the landing page
+11:39:05 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-logo-renderer[@id='logo']/preceding-sibling::*[@id='guide-button']
+11:39:05 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-logo-renderer[@id='logo']/preceding-sibling::*[@id='guide-button']
+11:39:05 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:05 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:05 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:05 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking language dropdown...
+11:39:06 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+11:39:06 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+11:39:07 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Looking for language element with name: Afrikaans
+11:39:07 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Afrikaans']
+11:39:07 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Afrikaans']
+11:39:09 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:09 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:09 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:10 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:10 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:10 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:10 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Fetching the side menu in collapsed view
+11:39:10 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:10 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:11 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:11 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:11 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:11 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:16 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : AFRIKAANS
+Input Text        : Tuis Kortvideo's Intekeninge Myne
+========================================
+11:39:16 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - text sent to lingua is       Tuis Kortvideo's Intekeninge Myne
+11:39:16 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - readHtmlLang() - locating <html> and reading lang property
+11:39:16 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Language attribute read: af-ZA
+11:39:16 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Language check | Afrikaans | match | lang 'af-ZA' = 'af-ZA' | detection AFRIKAANS = AFRIKAANS
+11:39:16 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:16 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:17 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:17 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking language dropdown...
+11:39:17 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+11:39:18 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+11:39:18 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Looking for language element with name: Azərbaycan
+11:39:18 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Azərbaycan']
+11:39:18 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Azərbaycan']
+11:39:19 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:19 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:20 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:20 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:20 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:20 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:20 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Fetching the side menu in collapsed view
+11:39:20 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:21 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:21 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:21 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:22 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:22 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:22 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : AZERBAIJANI
+Input Text        : Əsas səhifə Abunəliklər Siz
+========================================
+11:39:22 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - text sent to lingua is       Əsas səhifə Abunəliklər Siz
+11:39:22 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - readHtmlLang() - locating <html> and reading lang property
+11:39:22 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Language attribute read: az-Latn-AZ
+11:39:22 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Skipping language detection check for flaky language=Azərbaycan
+11:39:22 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Language check | Azərbaycan | match | lang 'az-Latn-AZ' = 'az-Latn-AZ' | detection skipped (flaky), Lingua said AZERBAIJANI
+11:39:22 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:22 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:22 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:22 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking language dropdown...
+11:39:23 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+11:39:23 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+11:39:23 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Looking for language element with name: Bahasa Indonesia
+11:39:23 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Bahasa Indonesia']
+11:39:23 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Bahasa Indonesia']
+11:39:24 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:24 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:24 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:25 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:25 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:25 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:25 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Fetching the side menu in collapsed view
+11:39:25 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:25 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:25 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:25 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:26 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:26 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:26 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : ENGLISH
+Input Text        : Beranda Subscription Anda
+========================================
+11:39:26 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - text sent to lingua is       Beranda Subscription Anda
+11:39:26 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - readHtmlLang() - locating <html> and reading lang property
+11:39:26 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Language attribute read: id-ID
+11:39:26 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Skipping language detection check for flaky language=Bahasa Indonesia
+11:39:26 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Language check | Bahasa Indonesia | match | lang 'id-ID' = 'id-ID' | detection skipped (flaky), Lingua said ENGLISH
+11:39:26 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:26 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:26 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:26 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking language dropdown...
+11:39:27 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+11:39:27 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+11:39:27 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Looking for language element with name: Bosanski
+11:39:27 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Bosanski']
+11:39:27 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Bosanski']
+11:39:28 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:28 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:28 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:29 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:29 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:29 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:29 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Fetching the side menu in collapsed view
+11:39:29 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:29 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:29 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:30 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:30 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:30 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:30 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : BOSNIAN
+Input Text        : Početna stranica Pretplate Vi
+========================================
+11:39:30 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - text sent to lingua is       Početna stranica Pretplate Vi
+11:39:30 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - readHtmlLang() - locating <html> and reading lang property
+11:39:30 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Language attribute read: bs-Latn-BA
+11:39:30 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Language check | Bosanski | match | lang 'bs-Latn-BA' = 'bs-Latn-BA' | detection BOSNIAN = BOSNIAN
+11:39:30 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:30 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:30 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:30 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking language dropdown...
+11:39:31 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+11:39:31 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+11:39:32 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Looking for language element with name: Català
+11:39:32 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Català']
+11:39:32 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Català']
+11:39:32 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:32 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:32 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:33 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:33 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:33 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:33 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Fetching the side menu in collapsed view
+11:39:33 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:33 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:34 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:34 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:34 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:34 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:34 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : CATALAN
+Input Text        : Inici Subscripcions Tu
+========================================
+11:39:34 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - text sent to lingua is       Inici Subscripcions Tu
+11:39:34 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - readHtmlLang() - locating <html> and reading lang property
+11:39:34 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Language attribute read: ca-ES
+11:39:34 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Language check | Català | match | lang 'ca-ES' = 'ca-ES' | detection CATALAN = CATALAN
+11:39:34 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:34 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:35 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:35 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking language dropdown...
+11:39:35 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+11:39:35 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+11:39:35 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Looking for language element with name: Dansk
+11:39:35 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Dansk']
+11:39:35 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Dansk']
+11:39:36 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:36 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:36 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:37 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:37 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:37 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:37 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Fetching the side menu in collapsed view
+11:39:37 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:37 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:38 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:38 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:38 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:38 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:38 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : DUTCH
+Input Text        : Start Abonnementer Dig
+========================================
+11:39:38 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - text sent to lingua is       Start Abonnementer Dig
+11:39:38 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - readHtmlLang() - locating <html> and reading lang property
+11:39:38 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Language attribute read: da-DK
+11:39:38 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Skipping language detection check for flaky language=Dansk
+11:39:38 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Language check | Dansk | match | lang 'da-DK' = 'da-DK' | detection skipped (flaky), Lingua said DUTCH
+11:39:38 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:38 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:38 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:39 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking language dropdown...
+11:39:39 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+11:39:39 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+11:39:39 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Looking for language element with name: Deutsch
+11:39:39 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Deutsch']
+11:39:39 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Deutsch']
+11:39:40 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:40 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:41 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:41 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:41 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:41 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:41 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Fetching the side menu in collapsed view
+11:39:41 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:41 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:42 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:42 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:42 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:42 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:42 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : GERMAN
+Input Text        : Startseite Abos Mein
+========================================
+11:39:42 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - text sent to lingua is       Startseite Abos Mein
+11:39:42 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - readHtmlLang() - locating <html> and reading lang property
+11:39:42 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Language attribute read: de-DE
+11:39:42 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Language check | Deutsch | match | lang 'de-DE' = 'de-DE' | detection GERMAN = GERMAN
+11:39:42 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:42 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:42 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:42 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking language dropdown...
+11:39:43 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+11:39:43 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+11:39:44 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Looking for language element with name: Eesti
+11:39:44 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Eesti']
+11:39:44 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Eesti']
+11:39:44 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:44 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:45 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:45 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:45 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:45 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:45 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Fetching the side menu in collapsed view
+11:39:45 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:45 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:46 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:46 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:46 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:46 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:46 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : ESTONIAN
+Input Text        : Avaleht Tellimused Teie
+========================================
+11:39:46 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - text sent to lingua is       Avaleht Tellimused Teie
+11:39:46 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - readHtmlLang() - locating <html> and reading lang property
+11:39:46 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Language attribute read: et-EE
+11:39:46 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Language check | Eesti | match | lang 'et-EE' = 'et-EE' | detection ESTONIAN = ESTONIAN
+11:39:46 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:46 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:46 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:47 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking language dropdown...
+11:39:47 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+11:39:47 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+11:39:47 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Looking for language element with name: English (India)
+11:39:47 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='English (India)']
+11:39:48 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='English (India)']
+11:39:48 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:48 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:49 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:49 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:49 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:49 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:49 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Fetching the side menu in collapsed view
+11:39:49 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:49 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:50 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:50 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:50 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:50 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:50 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : ENGLISH
+Input Text        : Home Shorts Subscriptions You
+========================================
+11:39:50 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - text sent to lingua is       Home Shorts Subscriptions You
+11:39:50 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - readHtmlLang() - locating <html> and reading lang property
+11:39:50 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Language attribute read: en-IN
+11:39:50 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Language check | English (India) | match | lang 'en-IN' = 'en-IN' | detection ENGLISH = ENGLISH
+11:39:50 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:50 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:50 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:51 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking language dropdown...
+11:39:51 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+11:39:51 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+11:39:51 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Looking for language element with name: English (UK)
+11:39:51 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='English (UK)']
+11:39:52 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='English (UK)']
+11:39:52 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:52 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:53 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:53 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:53 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:53 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:53 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Fetching the side menu in collapsed view
+11:39:53 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:53 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:54 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:54 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:54 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Finding elements list: By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:54 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Found 4 ready elements (attempt 1): By.xpath: //ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer
+11:39:54 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : ENGLISH
+Input Text        : Home Shorts Subscriptions You
+========================================
+11:39:54 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - text sent to lingua is       Home Shorts Subscriptions You
+11:39:54 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - readHtmlLang() - locating <html> and reading lang property
+11:39:55 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Language attribute read: en-GB
+11:39:55 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Language check | English (UK) | match | lang 'en-GB' = 'en-GB' | detection ENGLISH = ENGLISH
+11:39:55 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking settings ellipses button...
+11:39:55 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:55 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+11:39:55 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - Clicking language dropdown...
+11:39:55 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+11:39:55 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+11:39:55 [TestNG-test-Yt Master Tests-1] INFO  verifyingSideMenuLanguage_Collapsed_11-38-49 - [verifyingSideMenuLanguage_Collapsed_11-38-49] Summary | passed 10 of 10 | detection skipped: 3
