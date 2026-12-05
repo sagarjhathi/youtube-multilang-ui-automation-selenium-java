@@ -230,6 +230,52 @@ public class GenericUtility extends BasePage {
 		return option.equals(NO_ENTRY) ? "" : option;
 	}
 
+	/** A group of alternative words written inline in an expected text: "{usual || other}". A brace group without "||" (like {slot}) is not one. */
+	private static final java.util.regex.Pattern ALTERNATIVES = java.util.regex.Pattern.compile("\\{([^{}]*\\|\\|[^{}]*)\\}");
+
+	/**
+	 * Every version of a text whose words may vary. A word with more than one accepted wording is written inline as
+	 * {usual || other}; the first option is the usual one. "Home {Ev || Əsas səhifə} Shorts" gives two texts. Several
+	 * groups give every combination, the all-usual text first. Only the listed words vary: the rest of the text must
+	 * still be equal.
+	 *
+	 * @return {text, description of the choices}; one entry holding the unchanged text when there is no group
+	 * @throws IllegalArgumentException for an empty or a repeated option (a typo in the sheet must not pass silently)
+	 */
+	public static List<String[]> expandAlternatives(String text) {
+		List<String[]> versions = new ArrayList<>();
+		java.util.regex.Matcher group = ALTERNATIVES.matcher(text);
+		if (!group.find()) {
+			versions.add(new String[] { text, "" });
+			return versions;
+		}
+		List<String> seen = new ArrayList<>();
+		for (String raw : group.group(1).split("\\|\\|", -1)) {
+			String option = raw.trim();
+			if (option.isEmpty() || seen.contains(option)) {
+				throw new IllegalArgumentException("Alternatives group '" + group.group() + "' has an empty or repeated option, in the text: " + text);
+			}
+			seen.add(option);
+			String rest = text.substring(0, group.start()) + option + text.substring(group.end());
+			for (String[] version : expandAlternatives(rest)) {
+				versions.add(new String[] { version[0], "word=" + option + (version[1].isEmpty() ? "" : " " + version[1]) });
+			}
+		}
+		return versions;
+	}
+
+	/**
+	 * The allowed texts of a collapsed side-menu row: only the inline alternatives, no placeholders. The texts are
+	 * only trimmed, the collapsed menu is compared as it is shown (no keyword stripping).
+	 */
+	public static List<String[]> acceptedCollapsedTexts(String base) {
+		List<String[]> accepted = new ArrayList<>();
+		for (String[] version : expandAlternatives(base)) {
+			accepted.add(new String[] { version[0].trim(), version[1] });
+		}
+		return accepted;
+	}
+
 	/**
 	 * Every version of the side menu that YouTube may show for one language. The base text holds a
 	 * {placeholder} for each part that varies; each placeholder has a list of options. Starting with the base
@@ -244,8 +290,11 @@ public class GenericUtility extends BasePage {
 	public static List<String[]> acceptedSideMenuTexts(String base, Map<String, List<String>> options) {
 		List<String> texts = new ArrayList<>();
 		List<String> descriptions = new ArrayList<>();
-		texts.add(base);
-		descriptions.add("");
+		// words written inline as {usual || other} come first: one text per choice, the usual choices first
+		for (String[] version : expandAlternatives(base)) {
+			texts.add(version[0]);
+			descriptions.add(version[1]);
+		}
 		for (Map.Entry<String, List<String>> placeholder : options.entrySet()) {
 			List<String> nextTexts = new ArrayList<>();
 			List<String> nextDescriptions = new ArrayList<>();

@@ -101,6 +101,7 @@ This project demonstrates:
   - YouTube shows the Hype word, the Live word or nothing in one slot, and sometimes a localized trial offer instead of "YouTube Premium"
   - `expectedSideMenuExpanded.xlsx` holds a base text with `{slot}` and `{premium}` plus the options of each (separated by ` || `, `(none)` = entry missing)
   - The page text must equal one of the generated texts; anything else (for example "Gaming" in the slot) fails against the usual first version
+  - Any word can also list its own alternatives inline as `{usual || other}` (first = usual), in the expanded and the collapsed sheet, for example `{Ev || Əsas səhifə} Shorts ...`. Only the listed words vary; the rest of the menu must still be equal, and the log says which version matched
   - A new YouTube form is a one-cell data edit; offline checks: `mvn test -Dsurefire.suiteXmlFiles=src/main/test/java/runners/offline.xml`
 - **Stable menu read**:
   - The side menu is re-read every 500 ms until 3 reads in a row are identical, so a half-rendered menu is not compared

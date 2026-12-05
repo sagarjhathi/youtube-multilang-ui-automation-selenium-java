@@ -291,12 +291,20 @@ public class YtMasterTests extends BaseTest{
 					}
 				}
 
-				String expectedData =	Canary.canary(DataSheets.sideMenuCollapsed().get(langText).get("Expected Text"), i, 0);
-				String actualData=sideMenuItems.toString();
+				// the sheet text may list alternative words as {usual || other}; the page must equal one of the versions
+				String baseText =	Canary.canary(DataSheets.sideMenuCollapsed().get(langText).get("Expected Text"), i, 0);
+				List<String[]> acceptedTexts=GenericUtility.acceptedCollapsedTexts(baseText);
+				String actualData=sideMenuItems.toString().trim();
+				int acceptedIndex=GenericUtility.indexOfAcceptedText(acceptedTexts, actualData);
+				// no match: compare with the usual (first) version so the failure shows the usual expected / received difference
+				String expectedData=acceptedTexts.get(acceptedIndex>=0?acceptedIndex:0)[0];
+				String version=acceptedIndex>0?acceptedTexts.get(acceptedIndex)[1]:acceptedIndex==0?"usual":"none of the "+acceptedTexts.size()+" matches";
 
-
-				GenericUtility.logComparison("Collapsed side menu", langText, actualData.trim().equals(expectedData.trim()), actualData.trim().length(), null);
-				GenericUtility.softAssertEquals(softAssert, guard, langText, actualData.trim(),expectedData.trim(),"Side menu text differs | language="+langText);
+				GenericUtility.logComparison("Collapsed side menu", langText, acceptedIndex>=0, actualData.length(), "version: "+version);
+				if(acceptedIndex!=0) {
+					guard.count(acceptedIndex>0?"other version":"unknown version");
+				}
+				GenericUtility.softAssertEquals(softAssert, guard, langText, actualData,expectedData,"Side menu text differs | language="+langText);
 
 
 				landingPage.toggleSettingsMenu();
