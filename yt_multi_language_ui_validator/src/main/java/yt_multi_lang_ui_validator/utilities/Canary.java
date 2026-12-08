@@ -13,6 +13,15 @@ import main.java.yt_multi_lang_ui_validator.logger.LoggerUtility;
  *
  * Use it on the expected side of a check: {@code Canary.canary(expected, row, spoiledRow)} returns the value
  * unchanged unless canary mode is on and {@code row == spoiledRow}.
+ *
+ * Adding a canary to a new check: wrap its EXPECTED value, give it a spoiledRow number that no other check of the
+ * same test uses (so one bad row cannot hide behind another), and keep canary runs to 5 items so that row is reached.
+ * Use the 4-argument form when a plain " CANARY" suffix would not make the check fail (it writes the wrong value out).
+ * Spoiled rows used today, per test:
+ *   side-menu text (expanded, collapsed) and search filter text: 0 (the base / expected text)
+ *   language tests: 1 = expected language, 2 = expected html lang; collapsed side menu language uses 3 for the language
+ *   settings menu language: 1 and 2 as above, and 4 spoils the language name used for the sheet lookup (the item fails)
+ *   country code tests: 0 and 1 (the first two locations of the half)
  */
 public class Canary {
 
