@@ -181,7 +181,7 @@ public class YtMasterTests extends BaseTest{
 
 
 				String applicableLanguage=langText;
-				String detectedLanguage=LinguaHelper.detectLanguage(genericUtility.removeEnglishWordsForNonEnglish(sideMenuItems.toString(), langText));
+				String detectedLanguage=LinguaHelper.detectLanguage(GenericUtility.removeEnglishWordsForNonEnglish(sideMenuItems.toString(), langText));
 				String expectedLanguage=Canary.canary(DataSheets.expectedLanguage().get(langText).get("Expected Language"), i, 1);
 
 
@@ -381,7 +381,7 @@ public class YtMasterTests extends BaseTest{
 
 
 				String applicableLanguage=langText;
-				String textForLingua=genericUtility.removeEnglishWordsForNonEnglish(sideMenuItems.toString(), langText);
+				String textForLingua=GenericUtility.removeEnglishWordsForNonEnglish(sideMenuItems.toString(), langText);
 				String detectedLanguage=LinguaHelper.detectLanguage(textForLingua);
 				log.info("text sent to lingua is "+"      "+textForLingua);
 				String expectedLanguage=Canary.canary(DataSheets.expectedLanguage().get(langText).get("Expected Language"), i, 3);
@@ -465,7 +465,7 @@ public class YtMasterTests extends BaseTest{
 
 
 				String applicableLanguage=langText;
-				String detectedLanguage=LinguaHelper.detectLanguage(genericUtility.repeatTextForDetection(languageFromSettings, 4));
+				String detectedLanguage=LinguaHelper.detectLanguage(GenericUtility.repeatTextForDetection(languageFromSettings, 4));
 				String expectedLanguage=Canary.canary(DataSheets.expectedLanguage().get(langText).get("Expected Language"), i, 1);
 
 
@@ -753,7 +753,7 @@ public class YtMasterTests extends BaseTest{
 
 
 				String applicableLanguage=langText;
-				String detectedLanguage=LinguaHelper.detectLanguage(genericUtility.removeEnglishWordsForNonEnglish(globalSettingText, langText));
+				String detectedLanguage=LinguaHelper.detectLanguage(GenericUtility.removeEnglishWordsForNonEnglish(globalSettingText, langText));
 				String expectedLanguage=Canary.canary(DataSheets.expectedLanguage().get(langText).get("Expected Language"), i, 1);
 
 

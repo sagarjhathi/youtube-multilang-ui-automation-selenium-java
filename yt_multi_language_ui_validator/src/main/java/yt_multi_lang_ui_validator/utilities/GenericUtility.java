@@ -393,7 +393,7 @@ public class GenericUtility extends BasePage {
 	 * @param text         the UI text fetched from the page
 	 * @param languageName the language selected in the UI, as written in the sheet (e.g. "Deutsch", "English (US)")
 	 */
-	public String removeEnglishWordsForNonEnglish(String text, String languageName) {
+	public static String removeEnglishWordsForNonEnglish(String text, String languageName) {
 		if (text == null || languageName == null || languageName.trim().regionMatches(true, 0, "English", 0, 7)) {
 			return text;
 		}
@@ -411,7 +411,7 @@ public class GenericUtility extends BasePage {
 	 * already known from the sheet, so this only gives the detector enough input to confirm it; it adds no new
 	 * information. Blank text is returned unchanged.
 	 */
-	public String repeatTextForDetection(String text, int times) {
+	public static String repeatTextForDetection(String text, int times) {
 		if (text == null || text.isBlank() || times <= 1) {
 			return text;
 		}
