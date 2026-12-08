@@ -38,6 +38,11 @@ public class ReportManager {
         test.set(extentTest);
     }
 
+    // 🔹 Forget the current test, so a later result without onTestStart (e.g. a failed @BeforeMethod) is not written into the previous test
+    public static void clearTest() {
+        test.remove();
+    }
+
     // 🔹 Get current test (used everywhere)
     public static ExtentTest getTest() {
         return test.get();

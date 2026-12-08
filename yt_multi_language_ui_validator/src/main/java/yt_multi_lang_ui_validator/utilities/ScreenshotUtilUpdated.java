@@ -116,6 +116,7 @@ public class ScreenshotUtilUpdated {
 
 	private static String save(File held, String kind, String item, int attempt) {
 		String testName = ThreadContext.get("testName");
+		File src = held; // the temporary file of the picture, deleted at the end (Selenium leaves it in the temp folder)
 		try {
 			int limit = Canary.isCanary() ? MAX_SHOTS_CANARY : MAX_SHOTS;
 			int number = nextNumber(String.valueOf(testName), limit);
@@ -124,7 +125,9 @@ public class ScreenshotUtilUpdated {
 				return null;
 			}
 
-			File src = held != null ? held : takePicture();    // first, so nothing else comes between the failure and the picture
+			if (src == null) {
+				src = takePicture();    // first, so nothing else comes between the failure and the picture
+			}
 
 			String screenShotPath = PathManager.getScreenshotPath(testName);
 			new File(screenShotPath).mkdirs();
@@ -153,6 +156,10 @@ public class ScreenshotUtilUpdated {
 		} catch (Exception e) {
 			System.out.println("Screenshot failed (not fatal): " + e.getMessage() + " " + testName);
 			return null;
+		} finally {
+			if (src != null) {
+				src.delete(); // the picture was copied or compressed into the screenshot folder (or not wanted: limit reached)
+			}
 		}
 	}
 

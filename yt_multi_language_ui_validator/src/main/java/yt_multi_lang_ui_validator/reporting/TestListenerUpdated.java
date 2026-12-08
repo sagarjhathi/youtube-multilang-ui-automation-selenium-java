@@ -24,19 +24,29 @@ public class TestListenerUpdated implements ITestListener{
     @Override
     public void onTestSuccess(ITestResult result) {
 
+        ensureReportEntry(result);
         ReportManager.getTest().pass("Test Passed");
         Attachers.attachAllLogFolders(ThreadContext.get("testName"));
         Attachers.attachAllImageFolders(ThreadContext.get("testName"));
+        ReportManager.clearTest();
     }
 
     @Override
     public void onTestFailure(ITestResult result) {
 
+        ensureReportEntry(result);
         ReportManager.getTest().fail(result.getThrowable());
         captureIfFailedOutsideTheLoops(result);
         Attachers.attachAllLogFolders(ThreadContext.get("testName"));
         Attachers.attachAllImageFolders(ThreadContext.get("testName"));
+        ReportManager.clearTest();
+    }
 
+    /** A failed @BeforeMethod (for example the browser did not start) ends the test without onTestStart, so there is no report entry yet. */
+    private void ensureReportEntry(ITestResult result) {
+        if (ReportManager.getTest() == null) {
+            ReportManager.createTest(result.getName());
+        }
     }
 
     /**
@@ -53,11 +63,13 @@ public class TestListenerUpdated implements ITestListener{
     @Override
     public void onTestSkipped(ITestResult result) {
 
+        ensureReportEntry(result);
         ReportManager.getTest().skip("Test Skipped");
         ReportManager.getTest().fail(result.getThrowable());
         captureIfFailedOutsideTheLoops(result); // TestNG reports the first try of a retried test as skipped
         Attachers.attachAllLogFolders(ThreadContext.get("testName"));
         Attachers.attachAllImageFolders(ThreadContext.get("testName"));
+        ReportManager.clearTest();
     }
 
     @Override

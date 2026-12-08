@@ -75,11 +75,10 @@ public class DriverManager {
 
 					firefoxOptions.setPageLoadTimeout(pageLoadTimeout);
 					firefoxOptions.setScriptTimeout(scriptTimeout);
-					WebDriver firefoxDriver = new org.openqa.selenium.firefox.FirefoxDriver(firefoxOptions);
-
-					if(ConfigManager.getBoolean("firefox.runOnGrid", false)) {
-						firefoxDriver=GlobalGridUtility.createRemoteFirefoxDriver(ConfigManager.get("gridHubUrl"), firefoxOptions);
-					}
+					// on the grid the browser runs remotely, so no local browser is started first (it would never be closed)
+					WebDriver firefoxDriver = ConfigManager.getBoolean("firefox.runOnGrid", false)
+							? GlobalGridUtility.createRemoteFirefoxDriver(ConfigManager.get("gridHubUrl"), firefoxOptions)
+							: new org.openqa.selenium.firefox.FirefoxDriver(firefoxOptions);
 					driver.set(firefoxDriver);
 					try { firefoxDriver.manage().deleteAllCookies(); } catch (Exception ignored) {}
 
@@ -132,10 +131,10 @@ public class DriverManager {
 
 					edgeOptions.setPageLoadTimeout(pageLoadTimeout);
 					edgeOptions.setScriptTimeout(scriptTimeout);
-					WebDriver edgeDriver = new org.openqa.selenium.edge.EdgeDriver(edgeOptions);
-					if(ConfigManager.getBoolean("edge.runOnGrid", false)) {
-						edgeDriver=GlobalGridUtility.createRemoteEdgeDriver(ConfigManager.get("gridHubUrl"), edgeOptions);
-					}
+					// on the grid the browser runs remotely, so no local browser is started first (it would never be closed)
+					WebDriver edgeDriver = ConfigManager.getBoolean("edge.runOnGrid", false)
+							? GlobalGridUtility.createRemoteEdgeDriver(ConfigManager.get("gridHubUrl"), edgeOptions)
+							: new org.openqa.selenium.edge.EdgeDriver(edgeOptions);
 					driver.set(edgeDriver);
 					try { edgeDriver.manage().deleteAllCookies(); } catch (Exception ignored) {}
 					log.info("EdgeDriver initialized successfully for thread: {}", Thread.currentThread().threadId());
@@ -186,11 +185,10 @@ public class DriverManager {
 
 					options.setPageLoadTimeout(pageLoadTimeout);
 					options.setScriptTimeout(scriptTimeout);
-					WebDriver chromeDriver = new org.openqa.selenium.chrome.ChromeDriver(options);
-
-					if(ConfigManager.getBoolean("chrome.runOnGrid", false)) {
-						chromeDriver=GlobalGridUtility.createRemoteChromeDriver(ConfigManager.get("gridHubUrl"), options);
-					}
+					// on the grid the browser runs remotely, so no local browser is started first (it would never be closed)
+					WebDriver chromeDriver = ConfigManager.getBoolean("chrome.runOnGrid", false)
+							? GlobalGridUtility.createRemoteChromeDriver(ConfigManager.get("gridHubUrl"), options)
+							: new org.openqa.selenium.chrome.ChromeDriver(options);
 
 					driver.set(chromeDriver);
 					try { chromeDriver.manage().deleteAllCookies(); } catch (Exception ignored) {}
