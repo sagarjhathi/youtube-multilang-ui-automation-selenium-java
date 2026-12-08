@@ -19,7 +19,7 @@ public class ReportManager {
     private static ThreadLocal<ExtentTest> test = new ThreadLocal<>();
 
     // 🔹 Initialize report (run-level)
-    public static void initReport(String runPath) {    	
+    public static void initReport() {    	
     	
     	 String extentPath = PathManager.getReportFilePath();
 

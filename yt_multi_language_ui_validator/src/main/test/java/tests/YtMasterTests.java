@@ -1,11 +1,9 @@
 package main.test.java.tests;
 
-import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;
 import org.apache.logging.log4j.Logger;
 import org.apache.logging.log4j.ThreadContext;
-import org.apache.poi.openxml4j.exceptions.InvalidFormatException;
 import org.openqa.selenium.WebElement;
 import org.testng.SkipException;
 import org.testng.annotations.Test;
@@ -48,7 +46,6 @@ public class YtMasterTests extends BaseTest{
 
 		landingPage.openLanguageList();
 
-		String testName = ThreadContext.get("logFileName");
 		int languageCount = genericUtility.languageCountToRun(languages.size());
 
 
@@ -70,18 +67,6 @@ public class YtMasterTests extends BaseTest{
 
 				List<WebElement> listOfSideMenu=landingPage.readExpandedSideMenuEntries();
 
-				StringBuilder sideMenuItems=new StringBuilder();
-				for(int sideMenuItem=0;sideMenuItem<listOfSideMenu.size();sideMenuItem++) {
-					System.out.println(listOfSideMenu.get(sideMenuItem).getText());
-					sideMenuItems.append(listOfSideMenu.get(sideMenuItem).getText());
-
-					if(sideMenuItem!=listOfSideMenu.size()-1) {
-						sideMenuItems.append(" ");
-					}
-
-				}
-
-				System.out.println(sideMenuItems.toString()+"        Append text from list");
 
 
 				List<String> sideMenuTexts=new ArrayList<>();
@@ -93,6 +78,7 @@ public class YtMasterTests extends BaseTest{
 				String baseText=Canary.canary(sideMenuRow.get("Expected Text"), i, 0);
 				List<String[]> acceptedTexts=GenericUtility.loadAcceptedSideMenuTexts(sideMenuRow, baseText);
 				String actualData=GenericUtility.comparableSideMenuText(String.join(" ", sideMenuTexts));
+				log.info("[{}] Side menu text read | {} | {}", ThreadContext.get("testName"), langText, actualData);
 				int acceptedIndex=GenericUtility.indexOfAcceptedText(acceptedTexts, actualData);
 				// no match: compare with the usual (first) version so the failure shows the usual expected / received difference
 				String expectedData=acceptedTexts.get(acceptedIndex>=0?acceptedIndex:0)[0];
@@ -155,7 +141,6 @@ public class YtMasterTests extends BaseTest{
 
 		landingPage.openLanguageList();
 
-		String testName = ThreadContext.get("logFileName");
 		int languageCount = genericUtility.languageCountToRun(languages.size());
 
 
@@ -234,7 +219,7 @@ public class YtMasterTests extends BaseTest{
 
 
 	@Test(groups = {"non-lingua", "side-menu-collapsed"})
-	public void verifyingSideMenuText_Collapsed() throws InterruptedException, InvalidFormatException, IOException {
+	public void verifyingSideMenuText_Collapsed() throws InterruptedException {
 
 
 		YtLandingPage landingPage=new YtLandingPage();
@@ -250,7 +235,6 @@ public class YtMasterTests extends BaseTest{
 
 
 		int languageCount = genericUtility.languageCountToRun(languages.size());
-		String testName = ThreadContext.get("logFileName");
 
 		landingPage.openLandingPage();
 		landingPage.collapseSideMenuIfExpanded();
@@ -335,7 +319,7 @@ public class YtMasterTests extends BaseTest{
 
 
 	@Test(groups = {"lingua", "side-menu-collapsed"})
-	public void verifyingSideMenuLanguage_Collapsed() throws InterruptedException, InvalidFormatException, IOException {
+	public void verifyingSideMenuLanguage_Collapsed() throws InterruptedException {
 
 
 		YtLandingPage landingPage=new YtLandingPage();
@@ -351,14 +335,12 @@ public class YtMasterTests extends BaseTest{
 
 
 		int languageCount = genericUtility.languageCountToRun(languages.size());
-		String testName = ThreadContext.get("logFileName");
 		landingPage.openLandingPage();
 
 
 
 
 
-		genericUtility.getWindowHeightWidth();
 		landingPage.collapseSideMenuIfExpanded();
 
 
@@ -451,7 +433,6 @@ public class YtMasterTests extends BaseTest{
 		List<String> languages=DataSheets.languages().names();
 
 
-		String testName= ThreadContext.get("testName");
 
 
 		int languageCount = genericUtility.languageCountToRun(languages.size());
@@ -476,15 +457,10 @@ public class YtMasterTests extends BaseTest{
 
 				landingPage.languageEntry(langText).click();
 
-				// landingPage.toggleSettingsMenu();
 				landingPage.openSettingsMenu();
 				ScreenshotUtilUpdated.hold(); // the menu is closed before the checks, a failed check keeps this picture of the open menu
-				// landingPage.toggleSettingsMenu();
-				//
-				// landingPage.toggleSettingsMenu();
 
 				String languageFromSettings=landingPage.readSettingsMenuText();
-				// landingPage.toggleSettingsMenu();
 				landingPage.closeSettingsMenu();
 
 
@@ -502,7 +478,6 @@ public class YtMasterTests extends BaseTest{
 				genericUtility.assertLanguageDetectedAndAttributeMatch(softAssert, guard, langText, detectedLanguage, expectedLanguage, detectedLanguageAttribute, expectedLanguageAttribute, false, false);
 
 
-				// landingPage.toggleSettingsMenu();
 				landingPage.openSettingsMenu();
 				landingPage.openLanguageList();
 
@@ -659,7 +634,6 @@ public class YtMasterTests extends BaseTest{
 
 
 
-		String testName= ThreadContext.get("testName");
 
 
 
@@ -738,7 +712,6 @@ public class YtMasterTests extends BaseTest{
 		int languageCount = genericUtility.languageCountToRun(languages.size());
 
 
-		String testName= ThreadContext.get("testName");
 
 
 

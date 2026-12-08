@@ -153,9 +153,6 @@ public class DriverManager {
 						options.addArguments(windowSize);
 					}
 
-//					if (ConfigManager.getBoolean("chrome.arg.start_maximized", true)) {
-//						options.addArguments("--start-maximized");
-//					}
 					if (ConfigManager.getBoolean("chrome.arg.disable_gpu", true)) {
 						options.addArguments("--disable-gpu");
 					}
@@ -222,19 +219,13 @@ public class DriverManager {
 
 		if (currentDriver != null) {
 			try {
-		//		log.info("Closing WebDriver for thread: {}", Thread.currentThread().threadId());
 				currentDriver.quit();
-			} catch (Exception e) {
-			//	log.error("Error while quitting WebDriver for thread {}: {}", Thread.currentThread().threadId(), e.getMessage());
+			} catch (Exception ignored) {
+				// the browser may already be gone (crash, closed window); the thread must still be cleaned up
 			} finally {
 				driver.remove();
-		//		log.info("WebDriver instance removed from ThreadLocal for thread: {}", Thread.currentThread().threadId());
 			}
-		} else {
-		//	log.warn("quitDriver() called but no WebDriver was found for thread: {}", Thread.currentThread().threadId());
 		}
 	}
-
-
 
 }

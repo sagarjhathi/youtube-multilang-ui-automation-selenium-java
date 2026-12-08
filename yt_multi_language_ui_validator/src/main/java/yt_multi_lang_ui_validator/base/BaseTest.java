@@ -31,7 +31,7 @@ public class BaseTest {
 	      
 	      
 		  PathManager.setRunFolderPath(runPath);
-	      ReportManager.initReport(runPath);
+	      ReportManager.initReport();
 	 
 	      File runFolder = new File(runPath);
 	      runFolder.mkdirs();
@@ -63,11 +63,9 @@ public class BaseTest {
 	      String logPathName = PathManager.getLogPath(testName);
 
 	      // ✅ SET CONTEXT FIRST (VERY IMPORTANT)
-	      ThreadContext.put("testNameShort", params);
 	      ThreadContext.put("logFileName", testName);
 	      ThreadContext.put("logPath", logPathName);
 	      ThreadContext.put("testName", testName);
-	      ThreadContext.put("baseTestName",baseName);
 
 	      // ✅ Ensure folder exists BEFORE logging
 	      new File(logPathName).mkdirs();

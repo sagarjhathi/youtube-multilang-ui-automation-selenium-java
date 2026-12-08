@@ -109,16 +109,12 @@ public class YtLandingPage  extends BasePage{
 	 */
 	public void openLanguageList() throws InterruptedException {
 		log.info("Clicking language dropdown...");
-		// Old code: clicked straight away, so a missed ellipses click ended in "Find element failed after 3 attempts"
-		// safeAct.safeFindElement(languageRow).click();
 		recoverSettingsMenuIfClosed();
 		safeAct.safeFindElement(languageRow).click();
 	}
 
 	public void openLocationList() {
 		log.info("Clicking on location dropdown under settings..");
-		// Old code: clicked straight away, even if the settings menu had not opened
-		// safeAct.safeClick(locationRow);
 		recoverSettingsMenuIfClosed();
 		safeAct.safeClick(locationRow);
 
@@ -127,8 +123,6 @@ public class YtLandingPage  extends BasePage{
 	/** Collapses the side menu. Does nothing if it is already collapsed; clicks once more if the first click was missed. */
 	public void collapseSideMenuIfExpanded() {
 		log.info("Clicking left ellipses in the landing page");
-		// Old code: always clicked once, with no check that the side menu really collapsed
-		// safeAct.safeFindElement(sideMenuButton).click();
 		if (isSideMenuCollapsed()) {
 			log.info("Side menu is already collapsed, no click needed");
 			return;
@@ -317,7 +311,6 @@ public class YtLandingPage  extends BasePage{
 	/** The menu counts as open only while at least one of its rows is actually displayed on screen. */
 	private boolean isSettingsMenuOpen() {
 		try {
-			// return driver.findElements(settingsMenu).stream().anyMatch(WebElement::isDisplayed);
 			return driver.findElements(settingsMenuRows).stream().anyMatch(WebElement::isDisplayed);
 		} catch (StaleElementReferenceException e) {
 			return false;

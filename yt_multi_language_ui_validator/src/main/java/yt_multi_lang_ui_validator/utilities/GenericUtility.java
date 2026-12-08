@@ -61,15 +61,6 @@ public class GenericUtility extends BasePage {
     
     
     
-    public List<Integer> getWindowHeightWidth() {
-		int height=driver.manage().window().getSize().getHeight();
-		int width=driver.manage().window().getSize().getWidth();
-		System.out.println("height is "+height+"     width is"+width);
-		List<Integer> list=new ArrayList<>();
-		list.add(height);
-		list.add(width);
-		return list;	
-    }
     
     
     
