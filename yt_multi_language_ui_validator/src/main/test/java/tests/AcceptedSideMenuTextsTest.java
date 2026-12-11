@@ -259,6 +259,32 @@ public class AcceptedSideMenuTextsTest {
 		Assert.assertEquals(GenericUtility.indexOfAcceptedText(accepted, "Ana səhifə" + rest), -1);
 	}
 
+	// G) the real Swedish rows: "Ditt YouTube" is shown as "Du" (nightly run #693)
+
+	private static final String SWEDISH = "Svenska";
+	private static final String YOU_OLD = "Ditt YouTube";
+	private static final String YOU_NEW = "Du";
+
+	@Test
+	public void swedishExpandedAcceptsBothYouWordsOnly() {
+		String usual = acceptedByLanguage.get(SWEDISH).get(0)[0];
+		Assert.assertTrue(usual.contains(" " + YOU_OLD + " "), "the usual version holds the old word: " + usual);
+		assertAllowed(SWEDISH, usual);
+		assertAllowed(SWEDISH, usual.replace(YOU_OLD, YOU_NEW));
+		assertRejected(SWEDISH, usual.replace(YOU_OLD, "Din YouTube"));
+		assertRejected(SWEDISH, usual.replace(YOU_OLD, YOU_OLD + " " + YOU_NEW));
+	}
+
+	@Test
+	public void swedishCollapsedAcceptsBothYouWordsOnly() throws java.io.IOException {
+		String base = main.java.yt_multi_lang_ui_validator.fileReader.DataSheets.sideMenuCollapsed().get(SWEDISH).get("Expected Text");
+		List<String[]> accepted = GenericUtility.acceptedCollapsedTexts(base);
+		String usual = accepted.get(0)[0];
+		Assert.assertEquals(GenericUtility.indexOfAcceptedText(accepted, usual), 0);
+		Assert.assertEquals(GenericUtility.indexOfAcceptedText(accepted, usual.replace(YOU_OLD, YOU_NEW)), 1);
+		Assert.assertEquals(GenericUtility.indexOfAcceptedText(accepted, usual.replace(YOU_OLD, "Din YouTube")), -1);
+	}
+
 	// D) the data of all rows
 
 	@Test
