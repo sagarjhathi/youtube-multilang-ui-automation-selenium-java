@@ -62,7 +62,7 @@ yt_multi_language_ui_validator/    the Maven project (run every mvn command from
   src/main/resources/data/          7 Excel sheets: LanguagesList, countryCodes, expectedSideMenuExpanded,
                                     expectedSideMenuCollapsed, expectedSearchFilter,
                                     ApplicableLanguageExpectedLanguage, ApplicableLanguageExpectedAttibute
-  src/main/test/java/tests/         YtMasterTests (9 LIVE tests), AcceptedSideMenuTextsTest, CanaryTest, DataIntegrityTest, ScreenshotNamingTest, DetectionTextTest (46 OFFLINE tests)
+  src/main/test/java/tests/         YtMasterTests (9 LIVE tests), AcceptedSideMenuTextsTest, CanaryTest, DataIntegrityTest, ScreenshotNamingTest, DetectionTextTest (48 OFFLINE tests)
   src/main/test/java/retry/         RetryFailedTest, RetryListener
   src/main/test/java/runners/       testng.xml (live, parallel methods, 3 threads), lingua.xml, settings-options.xml, offline.xml
   src/test/resources/masterdata.properties          run settings
@@ -70,7 +70,7 @@ yt_multi_language_ui_validator/    the Maven project (run every mvn command from
 
 Note the odd layout: tests live under `src/main/test/java`, not `src/test/java`; only `masterdata.properties` is under `src/test/resources`.
 
-**Test counts** (from `@Test` annotations and the offline run, 2026-11-22): 9 live tests in `YtMasterTests` (the country-code test is two methods, one per half of the countries); 46 offline tests = `AcceptedSideMenuTextsTest` 22 (9 for inline alternatives and the Azərbaycan rows, added 2026-12-05) + `CanaryTest` 4 + `DataIntegrityTest` 7 (D7 added 2026-12-05) + `ScreenshotNamingTest` 7 + `DetectionTextTest` 6 (brand-word stripping before Lingua, added 2026-12-07). The offline run of 2026-12-07 reported 46 run, 0 failed, 0 skipped.
+**Test counts** (from `@Test` annotations and the offline run, 2026-11-22): 9 live tests in `YtMasterTests` (the country-code test is two methods, one per half of the countries); 48 offline tests = `AcceptedSideMenuTextsTest` 24 (9 for inline alternatives and the Azərbaycan rows, added 2026-12-05; 2 for the Svenska "Du" wording, added 2026-12-11) + `CanaryTest` 4 + `DataIntegrityTest` 7 (D7 added 2026-12-05) + `ScreenshotNamingTest` 7 + `DetectionTextTest` 6 (brand-word stripping before Lingua, added 2026-12-07). The offline run of 2026-12-16 reported 48 run, 0 failed, 0 skipped.
 
 **Git-ignored** (`.gitignore`): `docs/`, `.claude/`, `CLAUDE.local.md`, `.env`, `*.pem`, `*.key`, `target/`, `run_*/`, `test-output/`, `allure-results/`, `allure-report/`, `logs/`, `*.log`, `.metadata/`, `.vscode/`, `bin/`. **Tracked:** everything else, including `CLAUDE.md`. Only `CLAUDE.md` of the agent setup files is tracked; the rest are local and ignored.
 
@@ -81,7 +81,7 @@ Run from `yt_multi_language_ui_validator\` (where `pom.xml` is). Status: **verif
 | Purpose | Command | Status |
 |---|---|---|
 | Compile check | `mvn -q test-compile` | **verified**, exit 0 |
-| Offline suite (the fast check, no browser) | `mvn test "-Dsurefire.suiteXmlFiles=src/main/test/java/runners/offline.xml"` | **verified** 2026-12-07: 46 run, 0 failed, 0 skipped, BUILD SUCCESS (prints log4j `FileAppender` ERROR lines because the log path is empty offline; the tests still pass) |
+| Offline suite (the fast check, no browser) | `mvn test "-Dsurefire.suiteXmlFiles=src/main/test/java/runners/offline.xml"` | **verified** 2026-12-16: 48 run, 0 failed, 0 skipped, BUILD SUCCESS (prints log4j `FileAppender` ERROR lines because the log path is empty offline; the tests still pass) |
 | Lint / format | none; the repo has no lint tool | verified by reading `pom.xml` |
 | One live group (4 shards in CI) | `mvn test -Dgroups=side-menu-expanded` (or `side-menu-collapsed`, `settings-region`, `global-filter`) | UNVERIFIED today; **LIVE, ask first** |
 | By detector type | `mvn test -Dgroups=lingua` / `-Dgroups=non-lingua` | README, UNVERIFIED today; **LIVE, ask first** |
