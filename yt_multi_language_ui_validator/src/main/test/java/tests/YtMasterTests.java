@@ -75,8 +75,13 @@ public class YtMasterTests extends BaseTest{
 				}
 				// the sheet lists every version of the menu YouTube may show (slot and Premium entry options); the page must equal one of them
 				SheetLookup.SheetRow sideMenuRow=DataSheets.sideMenuExpanded().get(langText);
-				String baseText=Canary.canary(sideMenuRow.get("Expected Text"), i, 0);
-				List<String[]> acceptedTexts=GenericUtility.loadAcceptedSideMenuTexts(sideMenuRow, baseText);
+				// YouTube shows one of two menus: the usual one, or the new one (Home, Shorts, Subscriptions and a folded "More" group); each has its own expected text
+				boolean newLayout=landingPage.isNewSideMenuLayout();
+				String baseText=Canary.canary(sideMenuRow.get(newLayout?"Expected Text New Layout":"Expected Text"), i, 0);
+				List<String[]> acceptedTexts=newLayout
+						?GenericUtility.loadAcceptedNewLayoutTexts(sideMenuRow, baseText)
+						:GenericUtility.loadAcceptedSideMenuTexts(sideMenuRow, baseText);
+				log.info("[{}] Side menu layout | {} | {}", ThreadContext.get("testName"), langText, newLayout?"new":"usual");
 				String actualData=GenericUtility.comparableSideMenuText(String.join(" ", sideMenuTexts));
 				log.info("[{}] Side menu text read | {} | {}", ThreadContext.get("testName"), langText, actualData);
 				int acceptedIndex=GenericUtility.indexOfAcceptedText(acceptedTexts, actualData);
@@ -87,7 +92,7 @@ public class YtMasterTests extends BaseTest{
 
 				System.out.println("========="+expectedData+" =====  Expected data from the sheet");
 				GenericUtility.logComparison("Side menu", langText, acceptedIndex>=0, actualData.trim().length(), "version: "+version);
-				guard.count(acceptedIndex==0?"usual version":acceptedIndex>0?"other version":"unknown version");
+				guard.count(acceptedIndex<0?"unknown version":newLayout?"new layout":acceptedIndex==0?"usual version":"other version");
 				GenericUtility.softAssertEquals(softAssert, guard, langText, actualData.trim(),expectedData.trim(),"Side menu text differs | language="+langText);
 
 
