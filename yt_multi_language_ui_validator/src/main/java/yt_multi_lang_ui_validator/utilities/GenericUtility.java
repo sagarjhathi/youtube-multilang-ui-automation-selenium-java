@@ -329,6 +329,16 @@ public class GenericUtility extends BasePage {
 		return acceptedSideMenuTexts(base, options);
 	}
 
+	/**
+	 * Same for the NEW side menu (Home, Shorts, Subscriptions and a folded "More" group): its base text has only the
+	 * {premium} placeholder (the Premium entry is a trial offer on some sessions), which uses the row's "premium" options.
+	 */
+	public static List<String[]> loadAcceptedNewLayoutTexts(SheetLookup.SheetRow row, String base) {
+		Map<String, List<String>> options = new LinkedHashMap<>();
+		options.put("premium", splitOptions(row.get("premium")));
+		return acceptedSideMenuTexts(base, options);
+	}
+
 	/** Index of the allowed text that equals the (already cleaned) page text, or -1 when none does. */
 	public static int indexOfAcceptedText(List<String[]> accepted, String pageText) {
 		for (int index = 0; index < accepted.size(); index++) {

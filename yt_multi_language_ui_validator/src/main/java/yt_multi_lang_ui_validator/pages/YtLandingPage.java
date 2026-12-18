@@ -46,6 +46,11 @@ public class YtLandingPage  extends BasePage{
 
 	public By collapsedSideMenuEntries=By.xpath("//ytd-mini-guide-renderer[@class='style-scope ytd-app']//ytd-mini-guide-entry-renderer");
 
+	// new side menu layout (seen live 2026-12-18): Home, Shorts, Subscriptions and a folded "More" group that holds the other entries
+	public By moreGroupHeader=By.xpath("//ytd-guide-section-renderer//ytd-guide-entry-renderer[@id='header-entry']");
+
+	public By newLayoutEntries=By.xpath("//ytd-guide-section-renderer//ytd-guide-entry-renderer[not(@id='header-entry')]");
+
 	// settings menu
 	public By settingsMenu=By.xpath("//ytd-multi-page-menu-renderer");
 
@@ -204,10 +209,27 @@ public class YtLandingPage  extends BasePage{
 
 	}
 
+	/** True when YouTube shows the new side menu: a folded "More" group after Home, Shorts and Subscriptions. */
+	public boolean isNewSideMenuLayout() {
+		return !driver.findElements(moreGroupHeader).isEmpty();
+	}
+
 	public List<WebElement> readExpandedSideMenuEntries() throws InterruptedException{
 		log.info("Fetching the side menu in expanded view");
-		List<WebElement> sideMenuList=readUntilStable(() -> safeAct.safeFindElements(expandedSideMenuEntries));
-		return sideMenuList;
+		safeAct.safeFindElements(expandedSideMenuEntries); // waits until the menu is on the page (Home, Shorts and Subscriptions exist in both layouts)
+		if (isNewSideMenuLayout()) {
+			return readNewLayoutEntries();
+		}
+		return readUntilStable(() -> safeAct.safeFindElements(expandedSideMenuEntries));
+	}
+
+	/** New layout: unfold the "More" group when it is folded (its entries have no text yet), then read every entry except the "More" row itself. */
+	private List<WebElement> readNewLayoutEntries() throws InterruptedException {
+		if (driver.findElements(newLayoutEntries).stream().anyMatch(entry -> entry.getText().isBlank())) {
+			log.info("New side menu layout: opening the More group");
+			safeAct.safeFindElement(moreGroupHeader).click();
+		}
+		return readUntilStable(() -> driver.findElements(newLayoutEntries).stream().filter(entry -> !entry.getText().isBlank()).toList());
 	}
 
 
