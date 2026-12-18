@@ -45,7 +45,9 @@ public class TestListenerUpdated implements ITestListener{
     /** A failed @BeforeMethod (for example the browser did not start) ends the test without onTestStart, so there is no report entry yet. */
     private void ensureReportEntry(ITestResult result) {
         if (ReportManager.getTest() == null) {
-            ReportManager.createTest(result.getName());
+            // same name onTestStart would have used (BaseTest sets it before the test); the method name only when there is none
+            String runTestName = ThreadContext.get("testName");
+            ReportManager.createTest(runTestName != null ? runTestName : result.getName());
         }
     }
 
