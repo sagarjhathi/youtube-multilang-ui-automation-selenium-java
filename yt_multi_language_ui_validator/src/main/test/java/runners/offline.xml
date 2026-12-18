@@ -9,6 +9,9 @@
       <class name="main.test.java.tests.CanaryTest"/>
       <class name="main.test.java.tests.DataIntegrityTest"/>
       <class name="main.test.java.tests.DetectionTextTest"/>
+      <class name="main.test.java.tests.NewSideMenuLayoutTest"/>
+      <class name="main.test.java.tests.ReportListenerTest"/>
+      <class name="main.test.java.tests.RetryRuleTest"/>
       <class name="main.test.java.tests.ScreenshotNamingTest"/>
     </classes>
   </test>
