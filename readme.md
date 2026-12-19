@@ -103,6 +103,7 @@ This project demonstrates:
   - The page text must equal one of the generated texts; anything else (for example "Gaming" in the slot) fails against the usual first version
   - Any word can also list its own alternatives inline as `{usual || other}` (first = usual), in the expanded and the collapsed sheet, for example `{Ev || Əsas səhifə} Shorts ...`. Only the listed words vary; the rest of the menu must still be equal, and the log says which version matched
   - YouTube shows one of two side menus per browser session (seen live 2026-12-18): the usual one, or a new one with only Home, Shorts and Subscriptions plus a folded "More" group. The page object detects the new one (`isNewSideMenuLayout`), opens "More" and reads every entry; the text is then compared with the column `Expected Text New Layout` of `expectedSideMenuExpanded.xlsx` (inline `{a || b}` alternatives work there too; only `{premium}` (same options as the usual column) and the optional `{charts}` entry after Live (options in the column `charts`, "(none) || <word>") are placeholders). The run summary counts these rows as `new layout`
+  - The collapsed (mini) menu has the same two shapes. The usual one draws a word under each icon. The new one (Home, Shorts, Subscriptions, More; seen live 2026-12-19) draws no text, so the tests read each entry's link `aria-label` (the page's own name for it, also its hover tooltip) and compare it with the column `Expected Text New Layout` of `expectedSideMenuCollapsed.xlsx`. The run summary counts these rows as `icon-only menu`. Afrikaans is added to the collapsed languages whose Lingua detection is skipped (it reads the four words as Dutch); the `<html lang>` check still runs.
   - A new YouTube form is a one-cell data edit; offline checks: `mvn test -Dsurefire.suiteXmlFiles=src/main/test/java/runners/offline.xml`
 - **Stable menu read**:
   - The side menu is re-read every 500 ms until 3 reads in a row are identical, so a half-rendered menu is not compared
@@ -444,7 +445,7 @@ yt_multi_language_ui_validator/
     │   │   └── log4j2.xml
     │   └── test/java/
     │       ├── tests/           YtMasterTests, plus the offline tests (no browser):
-    │       │                    AcceptedSideMenuTextsTest, CanaryTest, DataIntegrityTest, ScreenshotNamingTest, DetectionTextTest, RetryRuleTest, ReportListenerTest
+    │       │                    AcceptedSideMenuTextsTest, CanaryTest, DataIntegrityTest, ScreenshotNamingTest, DetectionTextTest, RetryRuleTest, ReportListenerTest, NewSideMenuLayoutTest, IconOnlyCollapsedMenuTest
     │       ├── retry/           RetryFailedTest, RetryListener
     │       └── runners/         testng.xml, lingua.xml, settings-options.xml, offline.xml
     └── test/resources/
