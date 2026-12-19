@@ -86,6 +86,33 @@ public class NewSideMenuLayoutTest {
 		}
 	}
 
+	/** The new menu as the page shows it with the optional Charts entry (shown on some sessions), the usual Premium entry. */
+	private static String withCharts(String language) {
+		SheetLookup.SheetRow row = sheet().get(language);
+		String chartsWord = GenericUtility.splitOptions(row.get("charts")).get(1);
+		return row.get(COLUMN).replace("{premium}", GenericUtility.splitOptions(row.get("premium")).get(0)).replace("{charts}", chartsWord);
+	}
+
+	@Test
+	public void theChartsEntryIsOptional() {
+		for (String language : sheet().names()) {
+			Assert.assertTrue(newLayoutAllows(language, withCharts(language)), language + ": the menu with the Charts entry is not allowed");
+			Assert.assertTrue(newLayoutAllows(language, newLayoutTexts(language).get(0)[0]), language + ": the menu without the Charts entry is not allowed");
+			Assert.assertNotEquals(withCharts(language), newLayoutTexts(language).get(0)[0], language + ": the Charts word is empty");
+		}
+	}
+
+	@Test
+	public void theChartsEntryInTheWrongPlaceOrTwiceIsRejected() {
+		for (String language : sheet().names()) {
+			String chartsWord = GenericUtility.splitOptions(sheet().get(language).get("charts")).get(1);
+			String without = newLayoutTexts(language).get(0)[0];
+			Assert.assertFalse(newLayoutAllows(language, without + " " + chartsWord), language + ": Charts at the end was accepted");
+			Assert.assertFalse(newLayoutAllows(language, chartsWord + " " + without), language + ": Charts at the start was accepted");
+			Assert.assertFalse(newLayoutAllows(language, withCharts(language).replace(chartsWord, chartsWord + " " + chartsWord)), language + ": Charts twice was accepted");
+		}
+	}
+
 	@Test
 	public void anotherLanguagesMenuIsRejected() {
 		for (String language : sheet().names()) {
