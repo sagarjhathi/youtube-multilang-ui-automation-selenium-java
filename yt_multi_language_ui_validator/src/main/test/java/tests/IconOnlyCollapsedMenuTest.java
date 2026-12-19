@@ -7,6 +7,7 @@ import org.testng.annotations.Test;
 
 import main.java.yt_multi_lang_ui_validator.fileReader.DataSheets;
 import main.java.yt_multi_lang_ui_validator.fileReader.SheetLookup;
+import main.java.yt_multi_lang_ui_validator.pages.YtLandingPage;
 import main.java.yt_multi_lang_ui_validator.utilities.GenericUtility;
 
 /**
@@ -96,6 +97,30 @@ public class IconOnlyCollapsedMenuTest {
 		}
 		Assert.assertFalse(GenericUtility.isFlakyDetectionLanguage("Deutsch", true), "Deutsch must keep its detection check");
 		Assert.assertFalse(GenericUtility.isFlakyDetectionLanguage("Français", true), "Français must keep its detection check");
+	}
+
+	@Test
+	public void theWordsAreJoinedWithASpace() {
+		Assert.assertEquals(YtLandingPage.joinMenuWords(java.util.Arrays.asList("Home", "Shorts", "Subscriptions", "More"), true), "Home Shorts Subscriptions More");
+	}
+
+	/** Icons without text and without aria-labels leave nothing to compare: a clear error (LoopGuard stops the loop), never an empty text. */
+	@Test
+	public void anIconOnlyMenuWithoutAnyLabelIsAnError() {
+		IllegalStateException error = Assert.expectThrows(IllegalStateException.class, () -> YtLandingPage.joinMenuWords(java.util.Arrays.asList(null, "", " ", null), true));
+		Assert.assertTrue(error.getMessage().contains("aria-label"), "the error should name the missing aria-label: " + error.getMessage());
+	}
+
+	@Test
+	public void oneMissingLabelIsStillComparedAndFails() {
+		// a single empty label is not 'nothing to compare': the text is built and the comparison against the expected text fails
+		String text = YtLandingPage.joinMenuWords(java.util.Arrays.asList("Home", "Shorts", null, "More"), true);
+		Assert.assertFalse(iconOnlyAllows("English (US)", text), "a text with a missing label was accepted: " + text);
+	}
+
+	@Test
+	public void theUsualMenuKeepsItsBehaviour() {
+		Assert.assertEquals(YtLandingPage.joinMenuWords(java.util.Arrays.asList("Home", "Shorts", "Subscriptions", "You"), false), "Home Shorts Subscriptions You");
 	}
 
 	@Test

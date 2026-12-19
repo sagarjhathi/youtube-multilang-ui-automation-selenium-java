@@ -247,10 +247,21 @@ public class YtLandingPage  extends BasePage{
 	/** The mini menu words, space separated. An icon-only entry has no visible text, so its link's aria-label (the page's own name, also its hover tooltip) is used. */
 	public String collapsedMenuText(List<WebElement> entries) {
 		boolean iconOnly = isCollapsedMenuIconOnly(entries);
-		StringBuilder text = new StringBuilder();
+		List<String> words = new java.util.ArrayList<>();
 		for (WebElement entry : entries) {
-			String word = iconOnly ? entry.findElement(By.xpath(".//a[@id='endpoint']")).getAttribute("aria-label") : entry.getText();
+			words.add(iconOnly ? entry.findElement(By.xpath(".//a[@id='endpoint']")).getAttribute("aria-label") : entry.getText());
+		}
+		return joinMenuWords(words, iconOnly);
+	}
+
+	/** Joins the words with a space. An icon-only menu whose labels are all empty is an error, not a text to compare (nothing could be checked). */
+	public static String joinMenuWords(List<String> words, boolean iconOnly) {
+		StringBuilder text = new StringBuilder();
+		for (String word : words) {
 			text.append(word == null ? "" : word).append(" ");
+		}
+		if (iconOnly && text.toString().isBlank()) {
+			throw new IllegalStateException("The collapsed menu shows icons without text and its entries have no aria-label either (" + words.size() + " entries): there is nothing to compare");
 		}
 		return text.toString().trim();
 	}
