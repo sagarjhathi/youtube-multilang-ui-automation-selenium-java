@@ -331,11 +331,13 @@ public class GenericUtility extends BasePage {
 
 	/**
 	 * Same for the NEW side menu (Home, Shorts, Subscriptions and a folded "More" group): its base text has only the
-	 * {premium} placeholder (the Premium entry is a trial offer on some sessions), which uses the row's "premium" options.
+	 * {premium} placeholder (the Premium entry is a trial offer on some sessions) and the optional {charts} entry after Live
+	 * (shown on some sessions); they use the row's "premium" and "charts" options.
 	 */
 	public static List<String[]> loadAcceptedNewLayoutTexts(SheetLookup.SheetRow row, String base) {
 		Map<String, List<String>> options = new LinkedHashMap<>();
 		options.put("premium", splitOptions(row.get("premium")));
+		options.put("charts", splitOptions(row.get("charts")));
 		return acceptedSideMenuTexts(base, options);
 	}
 
