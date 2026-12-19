@@ -471,6 +471,7 @@ public class GenericUtility extends BasePage {
 	 */
 	// non-ASCII chars written as (char) codes so the source compiles regardless of platform encoding
 	private static final List<String> FLAKY_DETECTION_LANGUAGES_COLLAPSED = List.of(
+			"Afrikaans", // detector returns DUTCH on the icon-only menu's words (Tuis Kortvideo's Intekeninge Meer)
 			"Az" + (char) 0x259 + "rbaycan", // detector returns TURKISH
 			"Bahasa Indonesia", // detector returns ENGLISH
 			"Dansk", // detector returns DUTCH
@@ -479,7 +480,7 @@ public class GenericUtility extends BasePage {
 	/** Same idea for the expanded side menu, where only Bahasa Indonesia is still misdetected (ENGLISH); the others matched. */
 	private static final List<String> FLAKY_DETECTION_LANGUAGES_EXPANDED = List.of("Bahasa Indonesia");
 
-	public boolean isFlakyDetectionLanguage(String language, boolean collapsedMenu) {
+	public static boolean isFlakyDetectionLanguage(String language, boolean collapsedMenu) {
 		List<String> flaky = collapsedMenu ? FLAKY_DETECTION_LANGUAGES_COLLAPSED : FLAKY_DETECTION_LANGUAGES_EXPANDED;
 		return language != null && flaky.contains(language.trim());
 	}

@@ -270,28 +270,24 @@ public class YtMasterTests extends BaseTest{
 
 				List<WebElement> listOfSideMenu=landingPage.readCollapsedSideMenuEntries();
 
-				StringBuilder sideMenuItems=new StringBuilder();
-				for(int sideMenuItem=0;sideMenuItem<listOfSideMenu.size();sideMenuItem++) {
-					System.out.println(listOfSideMenu.get(sideMenuItem).getText());
-					sideMenuItems.append(listOfSideMenu.get(sideMenuItem).getText());
-
-					if(sideMenuItem!=listOfSideMenu.size()-1) {
-						sideMenuItems.append(" ");
-					}
-				}
+				// an icon-only mini menu (no drawn text) has its own expected column; the words come from the entries' aria-label
+				boolean iconOnly=landingPage.isCollapsedMenuIconOnly(listOfSideMenu);
+				String actualData=landingPage.collapsedMenuText(listOfSideMenu);
+				System.out.println(actualData);
 
 				// the sheet text may list alternative words as {usual || other}; the page must equal one of the versions
-				String baseText =	Canary.canary(DataSheets.sideMenuCollapsed().get(langText).get("Expected Text"), i, 0);
+				String baseText =	Canary.canary(DataSheets.sideMenuCollapsed().get(langText).get(iconOnly?"Expected Text New Layout":"Expected Text"), i, 0);
 				List<String[]> acceptedTexts=GenericUtility.acceptedCollapsedTexts(baseText);
-				String actualData=sideMenuItems.toString().trim();
 				int acceptedIndex=GenericUtility.indexOfAcceptedText(acceptedTexts, actualData);
 				// no match: compare with the usual (first) version so the failure shows the usual expected / received difference
 				String expectedData=acceptedTexts.get(acceptedIndex>=0?acceptedIndex:0)[0];
-				String version=acceptedIndex>0?acceptedTexts.get(acceptedIndex)[1]:acceptedIndex==0?"usual":"none of the "+acceptedTexts.size()+" matches";
+				String version=acceptedIndex>0?acceptedTexts.get(acceptedIndex)[1]:acceptedIndex==0?(iconOnly?"icon-only menu":"usual"):"none of the "+acceptedTexts.size()+" matches";
 
 				GenericUtility.logComparison("Collapsed side menu", langText, acceptedIndex>=0, actualData.length(), "version: "+version);
 				if(acceptedIndex!=0) {
 					guard.count(acceptedIndex>0?"other version":"unknown version");
+				} else if(iconOnly) {
+					guard.count("icon-only menu");
 				}
 				GenericUtility.softAssertEquals(softAssert, guard, langText, actualData,expectedData,"Side menu text differs | language="+langText);
 
@@ -374,14 +370,8 @@ public class YtMasterTests extends BaseTest{
 
 				List<WebElement> listOfSideMenu=landingPage.readCollapsedSideMenuEntries();
 
-				StringBuilder sideMenuItems=new StringBuilder();
-				for(int sideMenuItem=0;sideMenuItem<listOfSideMenu.size();sideMenuItem++) {
-					System.out.println(listOfSideMenu.get(sideMenuItem).getText());
-					sideMenuItems.append(listOfSideMenu.get(sideMenuItem).getText());
-					if(sideMenuItem!=listOfSideMenu.size()-1) {
-						sideMenuItems.append(" ");
-					}
-				}
+				String sideMenuItems=landingPage.collapsedMenuText(listOfSideMenu);
+				System.out.println(sideMenuItems);
 
 
 

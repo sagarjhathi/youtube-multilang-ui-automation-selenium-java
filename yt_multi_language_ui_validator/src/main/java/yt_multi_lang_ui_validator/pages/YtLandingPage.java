@@ -239,6 +239,22 @@ public class YtLandingPage  extends BasePage{
 		return sideMenuList;
 	}
 
+	/** True when the mini menu draws no text (icons only, the new menu: Home, Shorts, Subscriptions, More). */
+	public boolean isCollapsedMenuIconOnly(List<WebElement> entries) {
+		return !entries.isEmpty() && entries.stream().allMatch(entry -> entry.getText().isBlank());
+	}
+
+	/** The mini menu words, space separated. An icon-only entry has no visible text, so its link's aria-label (the page's own name, also its hover tooltip) is used. */
+	public String collapsedMenuText(List<WebElement> entries) {
+		boolean iconOnly = isCollapsedMenuIconOnly(entries);
+		StringBuilder text = new StringBuilder();
+		for (WebElement entry : entries) {
+			String word = iconOnly ? entry.findElement(By.xpath(".//a[@id='endpoint']")).getAttribute("aria-label") : entry.getText();
+			text.append(word == null ? "" : word).append(" ");
+		}
+		return text.toString().trim();
+	}
+
 
 	/** Extra reads allowed after the first one while the menu is still changing. */
 	private static final int MENU_MAX_EXTRA_READS = 10;
