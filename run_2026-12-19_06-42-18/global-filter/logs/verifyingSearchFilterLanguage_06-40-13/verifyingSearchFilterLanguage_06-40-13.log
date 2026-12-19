@@ -1,0 +1,400 @@
+06:40:13 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - No existing WebDriver found for current thread. Initializing a new ChromeDriver...
+06:40:13 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Loaded config from classpath: masterdata.properties
+06:40:16 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - WebDriverManager: chromedriver setup OK
+06:40:23 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - ChromeDriver initialized successfully for thread: 34
+06:40:24 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - SafeActions initialized with driver ChromeDriver: chrome on windows (fe45320cc90bbc4066d9e0d605760251)
+06:40:24 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - SafeActions initialized with driver ChromeDriver: chrome on windows (fe45320cc90bbc4066d9e0d605760251)
+06:40:24 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Initialized YtLandingPage with driver: ChromeDriver: chrome on windows (fe45320cc90bbc4066d9e0d605760251)
+06:40:24 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Execution is Not CRON Job Hence referring to normal keys from UtilData
+06:40:24 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Row count is == 11
+06:40:28 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Opened YouTube landing page.
+06:40:28 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Giving input into the search bar with input as  = youtube
+06:40:28 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to click element: By.xpath: //input[@class='ytSearchboxComponentInput yt-searchbox-input title']
+06:40:28 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Clicked successfully (attempt 1): By.xpath: //input[@class='ytSearchboxComponentInput yt-searchbox-input title']
+06:40:28 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //input[@class='ytSearchboxComponentInput yt-searchbox-input title']
+06:40:28 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //input[@class='ytSearchboxComponentInput yt-searchbox-input title']
+06:40:28 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - clickEnter(By.xpath: //input[@class='ytSearchboxComponentInput yt-searchbox-input title'])
+06:40:28 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //input[@class='ytSearchboxComponentInput yt-searchbox-input title']
+06:40:28 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //input[@class='ytSearchboxComponentInput yt-searchbox-input title']
+06:40:29 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Sent ENTER to By.xpath: //input[@class='ytSearchboxComponentInput yt-searchbox-input title']
+06:40:29 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:40:29 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:29 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:29 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking language dropdown...
+06:40:29 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+06:40:29 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+06:40:30 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Looking for language element with name: Afrikaans
+06:40:30 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Afrikaans']
+06:40:31 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Afrikaans']
+06:40:34 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:40:34 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:35 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:35 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:40:35 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:35 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:35 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking on global filter button in landing page..
+06:40:35 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to click element: By.xpath: //div[@id='filter-button']
+06:40:36 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Clicked successfully (attempt 1): By.xpath: //div[@id='filter-button']
+06:40:36 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Fetching the data from the global filter in landing page
+06:40:36 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-search-filter-options-dialog-renderer[@class='style-scope ytd-popup-container']
+06:40:36 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-search-filter-options-dialog-renderer[@class='style-scope ytd-popup-container']
+06:40:36 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Closing the global filter pop-up in landing page..
+06:40:36 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //yt-icon[@icon='close']
+06:40:36 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //yt-icon[@icon='close']
+06:40:37 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : AFRIKAANS
+Input Text        : Soekfilters TIPE Video’s Kortvideo’s Kanale Snitlyste Flieks TYDSDUUR Korter as 3 minute 3-20 minute Langer as 20 minute OPLAAIDATUM Vandag Vandeesweek Vandeesmaand Hierdie jaar KENMERKE Regstreeks 4K HD Onderskrifte Creative Commons 360° VR180 3D HDR Ligging Gekoop PRIORITISEER Relevansie Gewildheid
+========================================
+06:40:37 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - readHtmlLang() - locating <html> and reading lang property
+06:40:37 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Language attribute read: af-ZA
+06:40:37 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Language check | Afrikaans | match | lang 'af-ZA' = 'af-ZA' | detection AFRIKAANS = AFRIKAANS
+06:40:37 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:40:37 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:37 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:37 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking language dropdown...
+06:40:37 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+06:40:37 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+06:40:38 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Looking for language element with name: Azərbaycan
+06:40:38 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Azərbaycan']
+06:40:38 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Azərbaycan']
+06:40:39 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:40:39 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:41 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:41 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:40:41 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:41 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:41 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking on global filter button in landing page..
+06:40:41 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to click element: By.xpath: //div[@id='filter-button']
+06:40:41 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Clicked successfully (attempt 1): By.xpath: //div[@id='filter-button']
+06:40:41 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Fetching the data from the global filter in landing page
+06:40:41 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-search-filter-options-dialog-renderer[@class='style-scope ytd-popup-container']
+06:40:41 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-search-filter-options-dialog-renderer[@class='style-scope ytd-popup-container']
+06:40:42 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Closing the global filter pop-up in landing page..
+06:40:42 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //yt-icon[@icon='close']
+06:40:42 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //yt-icon[@icon='close']
+06:40:42 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : AZERBAIJANI
+Input Text        : Axtarış filtrləri NÖV Videolar Kanallar Mahnı siyahıları Filmlər MÜDDƏT 3 dəqiqədən az 3 - 20 dəqiqə 20 dəqiqədən çox YÜKLƏMƏ TARIXI Bu gün Bu həftə Bu ay Bu il FUNKSIYALAR Canlı 4K HD Altyazılar/gizli altyazılar Creative Commons lisenziyalı 360° VR180 3D HDR Məkan Satın alınmış PRIORITETLƏŞDIRIN uyğunluq Populyarlıq
+========================================
+06:40:42 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - readHtmlLang() - locating <html> and reading lang property
+06:40:42 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Language attribute read: az-Latn-AZ
+06:40:42 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Language check | Azərbaycan | match | lang 'az-Latn-AZ' = 'az-Latn-AZ' | detection AZERBAIJANI = AZERBAIJANI
+06:40:42 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:40:42 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:42 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:42 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking language dropdown...
+06:40:42 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+06:40:42 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+06:40:43 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Looking for language element with name: Bahasa Indonesia
+06:40:43 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Bahasa Indonesia']
+06:40:43 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Bahasa Indonesia']
+06:40:44 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:40:44 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:45 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:46 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:40:46 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:46 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:46 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking on global filter button in landing page..
+06:40:46 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to click element: By.xpath: //div[@id='filter-button']
+06:40:46 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Clicked successfully (attempt 1): By.xpath: //div[@id='filter-button']
+06:40:46 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Fetching the data from the global filter in landing page
+06:40:46 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-search-filter-options-dialog-renderer[@class='style-scope ytd-popup-container']
+06:40:46 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-search-filter-options-dialog-renderer[@class='style-scope ytd-popup-container']
+06:40:46 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Closing the global filter pop-up in landing page..
+06:40:46 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //yt-icon[@icon='close']
+06:40:46 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //yt-icon[@icon='close']
+06:40:47 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : INDONESIAN
+Input Text        : Filter penelusuran JENIS Video Channel Playlist Film DURASI Kurang dari 3 menit 3—20 menit Lebih dari 20 menit TANGGAL UPLOAD Hari ini Minggu ini Bulan ini Tahun ini FITUR Live 4K HD Subtitel/CC Creative Commons 360° VR180 3D HDR Lokasi Dibeli PRIORITASKAN Relevansi Popularitas
+========================================
+06:40:47 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - readHtmlLang() - locating <html> and reading lang property
+06:40:47 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Language attribute read: id-ID
+06:40:47 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Language check | Bahasa Indonesia | match | lang 'id-ID' = 'id-ID' | detection INDONESIAN = INDONESIAN
+06:40:47 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:40:47 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:47 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:47 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking language dropdown...
+06:40:47 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+06:40:47 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+06:40:47 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Looking for language element with name: Bosanski
+06:40:47 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Bosanski']
+06:40:47 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Bosanski']
+06:40:48 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:40:48 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:49 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:50 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:40:50 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:50 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:50 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking on global filter button in landing page..
+06:40:50 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to click element: By.xpath: //div[@id='filter-button']
+06:40:51 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Clicked successfully (attempt 1): By.xpath: //div[@id='filter-button']
+06:40:51 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Fetching the data from the global filter in landing page
+06:40:51 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-search-filter-options-dialog-renderer[@class='style-scope ytd-popup-container']
+06:40:51 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-search-filter-options-dialog-renderer[@class='style-scope ytd-popup-container']
+06:40:51 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Closing the global filter pop-up in landing page..
+06:40:51 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //yt-icon[@icon='close']
+06:40:51 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //yt-icon[@icon='close']
+06:40:51 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : BOSNIAN
+Input Text        : Filteri pretraživanja VRSTA Videozapisi Shortsi Kanali Plejliste Filmovi TRAJANJE Manje od 3 minute 3–20 minuta Više od 20 minuta DATUM OTPREMANJA Danas Ova sedmica Ovog mjeseca Ove godine FUNKCIJE Uživo 4K HD Titlovi Creative Commons 360° VR180 3D HDR Lokacija Kupljeno DAVANJE PRIORITETA Relevantnost Popularnost
+========================================
+06:40:51 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - readHtmlLang() - locating <html> and reading lang property
+06:40:51 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Language attribute read: bs-Latn-BA
+06:40:51 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Language check | Bosanski | match | lang 'bs-Latn-BA' = 'bs-Latn-BA' | detection BOSNIAN = BOSNIAN
+06:40:51 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:40:51 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:51 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:51 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking language dropdown...
+06:40:52 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+06:40:52 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+06:40:52 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Looking for language element with name: Català
+06:40:52 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Català']
+06:40:52 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Català']
+06:40:53 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:40:53 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:54 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:55 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:40:55 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:55 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:55 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking on global filter button in landing page..
+06:40:55 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to click element: By.xpath: //div[@id='filter-button']
+06:40:55 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Clicked successfully (attempt 1): By.xpath: //div[@id='filter-button']
+06:40:55 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Fetching the data from the global filter in landing page
+06:40:55 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-search-filter-options-dialog-renderer[@class='style-scope ytd-popup-container']
+06:40:55 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-search-filter-options-dialog-renderer[@class='style-scope ytd-popup-container']
+06:40:56 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Closing the global filter pop-up in landing page..
+06:40:56 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //yt-icon[@icon='close']
+06:40:56 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //yt-icon[@icon='close']
+06:40:56 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : CATALAN
+Input Text        : Filtres de cerca TIPUS Vídeos Curts Canals Llistes de reproducció Pel·lícules DURADA Menys de 3 minuts Entre 3 i 20 de minuts Més de 20 minuts DATA DE PUJADA Avui Aquesta setmana Aquest mes Aquest any FUNCIONS En directe 4K HD Subtítols Creative Commons 360° VR180 3D HDR Ubicació Comprat PRIORITZA Rellevància Popularitat
+========================================
+06:40:56 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - readHtmlLang() - locating <html> and reading lang property
+06:40:56 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Language attribute read: ca-ES
+06:40:56 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Language check | Català | match | lang 'ca-ES' = 'ca-ES' | detection CATALAN = CATALAN
+06:40:56 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:40:56 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:56 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:56 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking language dropdown...
+06:40:56 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+06:40:56 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+06:40:57 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Looking for language element with name: Dansk
+06:40:57 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Dansk']
+06:40:57 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Dansk']
+06:40:58 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:40:58 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:59 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:40:59 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:40:59 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:41:00 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:41:00 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking on global filter button in landing page..
+06:41:00 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to click element: By.xpath: //div[@id='filter-button']
+06:41:00 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Clicked successfully (attempt 1): By.xpath: //div[@id='filter-button']
+06:41:00 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Fetching the data from the global filter in landing page
+06:41:00 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-search-filter-options-dialog-renderer[@class='style-scope ytd-popup-container']
+06:41:00 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-search-filter-options-dialog-renderer[@class='style-scope ytd-popup-container']
+06:41:00 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Closing the global filter pop-up in landing page..
+06:41:00 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //yt-icon[@icon='close']
+06:41:00 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //yt-icon[@icon='close']
+06:41:00 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : DANISH
+Input Text        : Søgefiltre TYPE Videoer Kanaler Playlister Film VARIGHED Under 3 minutter 3-20 minutter Over 20 minutter DATO FOR UPLOAD I dag Denne uge Denne måned I år EGENSKABER Live 4K HD Undertekster Creative Commons 360° VR180 3D HDR Lokation Købt PRIORITER Relevans Popularitet
+========================================
+06:41:00 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - readHtmlLang() - locating <html> and reading lang property
+06:41:00 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Language attribute read: da-DK
+06:41:00 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Language check | Dansk | match | lang 'da-DK' = 'da-DK' | detection DANISH = DANISH
+06:41:00 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:41:00 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:41:00 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:41:00 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking language dropdown...
+06:41:01 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+06:41:01 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+06:41:01 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Looking for language element with name: Deutsch
+06:41:01 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Deutsch']
+06:41:01 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Deutsch']
+06:41:02 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:41:02 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:41:03 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:41:04 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:41:04 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:41:04 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:41:04 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking on global filter button in landing page..
+06:41:04 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to click element: By.xpath: //div[@id='filter-button']
+06:41:04 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Clicked successfully (attempt 1): By.xpath: //div[@id='filter-button']
+06:41:04 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Fetching the data from the global filter in landing page
+06:41:04 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-search-filter-options-dialog-renderer[@class='style-scope ytd-popup-container']
+06:41:05 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-search-filter-options-dialog-renderer[@class='style-scope ytd-popup-container']
+06:41:05 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Closing the global filter pop-up in landing page..
+06:41:05 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //yt-icon[@icon='close']
+06:41:05 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //yt-icon[@icon='close']
+06:41:05 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : GERMAN
+Input Text        : Suchfilter TYP Videos Kanäle Playlists Filme DAUER Kürzer als 3 Minuten 3–20 Minuten Länger als 20 Minuten HOCHLADEDATUM Heute Diese Woche Dieser Monat Dieses Jahr EIGENSCHAFTEN Live 4K HD Untertitel/CC Creative Commons 360° VR180 3D HDR Standort Gekauft PRIORISIEREN Relevanz Beliebtheit
+========================================
+06:41:05 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - readHtmlLang() - locating <html> and reading lang property
+06:41:05 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Language attribute read: de-DE
+06:41:05 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Language check | Deutsch | match | lang 'de-DE' = 'de-DE' | detection GERMAN = GERMAN
+06:41:05 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:41:05 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:41:05 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:41:05 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking language dropdown...
+06:41:05 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+06:41:05 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+06:41:06 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Looking for language element with name: Eesti
+06:41:06 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Eesti']
+06:41:06 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='Eesti']
+06:41:07 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:41:07 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:41:08 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:41:09 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:41:09 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:41:09 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:41:09 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking on global filter button in landing page..
+06:41:09 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to click element: By.xpath: //div[@id='filter-button']
+06:41:09 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Clicked successfully (attempt 1): By.xpath: //div[@id='filter-button']
+06:41:09 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Fetching the data from the global filter in landing page
+06:41:09 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-search-filter-options-dialog-renderer[@class='style-scope ytd-popup-container']
+06:41:09 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-search-filter-options-dialog-renderer[@class='style-scope ytd-popup-container']
+06:41:09 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Closing the global filter pop-up in landing page..
+06:41:09 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //yt-icon[@icon='close']
+06:41:09 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //yt-icon[@icon='close']
+06:41:09 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : ESTONIAN
+Input Text        : Otsingufiltrid TÜÜP Videod Lühivideod Kanalid Esitusloendid Filmid KESTUS Alla 3 minuti 3–20 minutit Üle 20 minuti ÜLESLAADIMISE KUUPÄEV Täna See nädal See kuu See aasta FUNKTSIOONID Reaalajas 4K HD Subtiitrid Creative Commons 360° VR180 3D HDR Asukoht Ostetud PRIORITEETSUS Asjakohasus Populaarsus
+========================================
+06:41:09 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - readHtmlLang() - locating <html> and reading lang property
+06:41:09 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Language attribute read: et-EE
+06:41:09 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Language check | Eesti | match | lang 'et-EE' = 'et-EE' | detection ESTONIAN = ESTONIAN
+06:41:09 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:41:09 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:41:09 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:41:09 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking language dropdown...
+06:41:10 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+06:41:10 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+06:41:10 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Looking for language element with name: English (India)
+06:41:10 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='English (India)']
+06:41:10 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='English (India)']
+06:41:12 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:41:12 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:41:13 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:41:13 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:41:13 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:41:13 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:41:13 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking on global filter button in landing page..
+06:41:13 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to click element: By.xpath: //div[@id='filter-button']
+06:41:13 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Clicked successfully (attempt 1): By.xpath: //div[@id='filter-button']
+06:41:13 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Fetching the data from the global filter in landing page
+06:41:13 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-search-filter-options-dialog-renderer[@class='style-scope ytd-popup-container']
+06:41:13 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-search-filter-options-dialog-renderer[@class='style-scope ytd-popup-container']
+06:41:14 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Closing the global filter pop-up in landing page..
+06:41:14 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //yt-icon[@icon='close']
+06:41:14 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //yt-icon[@icon='close']
+06:41:14 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : ENGLISH
+Input Text        : Search filters
+TYPE
+Videos
+Shorts
+Channels
+Playlists
+Movies
+DURATION
+Under 3 minutes
+3–20 minutes
+Over 20 minutes
+UPLOAD DATE
+Today
+This week
+This month
+This year
+FEATURES
+Live
+4K
+HD
+Subtitles/CC
+Creative Commons
+360°
+VR180
+3D
+HDR
+Location
+Purchased
+PRIORITISE
+Relevance
+Popularity
+========================================
+06:41:14 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - readHtmlLang() - locating <html> and reading lang property
+06:41:14 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Language attribute read: en-IN
+06:41:14 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Language check | English (India) | match | lang 'en-IN' = 'en-IN' | detection ENGLISH = ENGLISH
+06:41:14 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:41:14 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:41:14 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:41:14 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking language dropdown...
+06:41:14 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: (//div[@id='content-icon'])[2]
+06:41:14 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: (//div[@id='content-icon'])[2]
+06:41:14 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Looking for language element with name: English (UK)
+06:41:14 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='English (UK)']
+06:41:15 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='English (UK)']
+06:41:16 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:41:16 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:41:17 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:41:18 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking settings ellipses button...
+06:41:18 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:41:18 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-topbar-menu-button-renderer[@class='style-scope ytd-masthead style-default']
+06:41:18 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Clicking on global filter button in landing page..
+06:41:18 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to click element: By.xpath: //div[@id='filter-button']
+06:41:18 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Clicked successfully (attempt 1): By.xpath: //div[@id='filter-button']
+06:41:18 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Fetching the data from the global filter in landing page
+06:41:18 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //ytd-search-filter-options-dialog-renderer[@class='style-scope ytd-popup-container']
+06:41:18 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //ytd-search-filter-options-dialog-renderer[@class='style-scope ytd-popup-container']
+06:41:19 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Closing the global filter pop-up in landing page..
+06:41:19 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Trying to find element: By.xpath: //yt-icon[@icon='close']
+06:41:19 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Element found and ready (attempt 1): By.xpath: //yt-icon[@icon='close']
+06:41:19 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - 
+========== LANGUAGE DETECTION ==========
+Detected Language : ENGLISH
+Input Text        : Search filters
+TYPE
+Videos
+Shorts
+Channels
+Playlists
+Movies
+DURATION
+Under 3 minutes
+3–20 minutes
+Over 20 minutes
+UPLOAD DATE
+Today
+This week
+This month
+This year
+FEATURES
+Live
+4K
+HD
+Subtitles/CC
+Creative Commons
+360°
+VR180
+3D
+HDR
+Location
+Purchased
+PRIORITISE
+Relevance
+Popularity
+========================================
+06:41:19 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - readHtmlLang() - locating <html> and reading lang property
+06:41:19 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - Language attribute read: en-GB
+06:41:19 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Language check | English (UK) | match | lang 'en-GB' = 'en-GB' | detection ENGLISH = ENGLISH
+06:41:19 [TestNG-test-Yt Master Tests-1] INFO  verifyingSearchFilterLanguage_06-40-13 - [verifyingSearchFilterLanguage_06-40-13] Summary | passed 10 of 10
