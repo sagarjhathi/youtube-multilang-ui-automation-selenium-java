@@ -96,10 +96,18 @@ public class GenericUtility extends BasePage {
 
 		boolean runForAllLanguages = ConfigManager.getBoolean("runForAllLanguages" + suffix, false);
 		int languageCount = ConfigManager.getInt("languageCount" + suffix, 5);
-		requireAtLeastOne("languageCount" + suffix, languageCount);
+		return languageRowsFor(isCron, runForAllLanguages, languageCount, fullRowCount);
+	}
+
+	/** The checks of {@link #languageRowsToRun} on values already read (static, so an offline test can call it without a browser). */
+	public static int languageRowsFor(boolean isCron, boolean runForAll, int languageCount, int fullRowCount) {
+		String key = "languageCount" + (isCron ? "CI" : "");
+		requireAtLeastOne(key, languageCount);
+		// row 0 of the sheets is the header: the languages are fullRowCount - 1
+		requireCountFits(key, runForAll, languageCount, fullRowCount - 1);
 
 		// the count is a number of languages and row 0 of the sheets is the header, so one more row is read
-		return countToRun(isCron, runForAllLanguages, languageCount + 1, fullRowCount);
+		return countToRun(isCron, runForAll, languageCount + 1, fullRowCount);
 	}
 
 	/** How many of the languages in the master list this run checks: all of them, or the first N (see {@link #languageRowsToRun}). */
@@ -115,9 +123,16 @@ public class GenericUtility extends BasePage {
 
 		boolean runForAllLocations = ConfigManager.getBoolean("runForAllLocations" + suffix, false);
 		int locationCount = ConfigManager.getInt("locationCount" + suffix, 5);
-		requireAtLeastOne("locationCount" + suffix, locationCount);
+		return locationCountFor(isCron, runForAllLocations, locationCount, fullRowCount);
+	}
 
-		return countToRun(isCron, runForAllLocations, locationCount, fullRowCount);
+	/** The checks of {@link #locationCountToRun} on values already read (static, so an offline test can call it without a browser). */
+	public static int locationCountFor(boolean isCron, boolean runForAll, int locationCount, int fullRowCount) {
+		String key = "locationCount" + (isCron ? "CI" : "");
+		requireAtLeastOne(key, locationCount);
+		requireCountFits(key, runForAll, locationCount, fullRowCount);
+
+		return countToRun(isCron, runForAll, locationCount, fullRowCount);
 	}
 
 	/**
@@ -136,9 +151,20 @@ public class GenericUtility extends BasePage {
 	}
 
 	/** A count of 0 or less would run no items and the test would pass having checked nothing. */
-	private void requireAtLeastOne(String key, int count) {
+	private static void requireAtLeastOne(String key, int count) {
 		if (count < 1) {
 			throw new IllegalArgumentException("Setting '" + key + "' must be at least 1 but is " + count);
+		}
+	}
+
+	/**
+	 * A count above the number of rows would quietly check fewer items than the setting says. Stops the run instead.
+	 * Not checked when "run for all" is on: the count is not used then.
+	 */
+	private static void requireCountFits(String key, boolean runForAll, int count, int availableRows) {
+		if (!runForAll && count > availableRows) {
+			throw new IllegalArgumentException("Run setting '" + key + "' is " + count + " but there are only " + availableRows
+					+ " rows (runForAll is off); lower it or turn runForAll on");
 		}
 	}
 
@@ -147,7 +173,7 @@ public class GenericUtility extends BasePage {
 	 * fetches and names its own isCron/runForAll/override values so it's clear at each call
 	 * site exactly which masterdata.properties keys were read.
 	 */
-	private int countToRun(boolean isCron, boolean runForAll, int overrideCount, int fullRowCount) {
+	private static int countToRun(boolean isCron, boolean runForAll, int overrideCount, int fullRowCount) {
 		log.info("[{}] Execution is {} Hence referring to {} keys from UtilData",
 				ThreadContext.get("testName"),
 				isCron ? "scheduled type /CRON Job on CI" : "Not CRON Job",
