@@ -98,10 +98,10 @@ public class YtMasterTests extends BaseTest{
 
 				landingPage.toggleSettingsMenu();
 
-				landingPage.openLanguageList();
 
 
 				guard.passed(langText);
+				guard.prepareNext(langText, () -> landingPage.openLanguageList(), () -> reopenLanguageDropdown(landingPage));
 			} catch (Exception e) {
 				if (guard.retryAfterFailure(langText, e, () -> reopenLanguageDropdown(landingPage))) {
 					i--; // run the same language again
@@ -203,10 +203,10 @@ public class YtMasterTests extends BaseTest{
 
 				landingPage.toggleSettingsMenu();
 
-				landingPage.openLanguageList();
 
 
 				guard.passed(langText);
+				guard.prepareNext(langText, () -> landingPage.openLanguageList(), () -> reopenLanguageDropdown(landingPage));
 			} catch (Exception e) {
 				if (guard.retryAfterFailure(langText, e, () -> reopenLanguageDropdown(landingPage))) {
 					i--; // run the same language again
@@ -294,9 +294,9 @@ public class YtMasterTests extends BaseTest{
 
 				landingPage.toggleSettingsMenu();
 
-				landingPage.openLanguageList();
 
 				guard.passed(langText);
+				guard.prepareNext(langText, () -> landingPage.openLanguageList(), () -> reopenCollapsedLanguageDropdown(landingPage));
 			} catch (Exception e) {
 				if (guard.retryAfterFailure(langText, e, () -> reopenCollapsedLanguageDropdown(landingPage))) {
 					i--; // run the same language again
@@ -396,9 +396,9 @@ public class YtMasterTests extends BaseTest{
 
 				landingPage.toggleSettingsMenu();
 
-				landingPage.openLanguageList();
 
 				guard.passed(langText);
+				guard.prepareNext(langText, () -> landingPage.openLanguageList(), () -> reopenCollapsedLanguageDropdown(landingPage));
 			} catch (Exception e) {
 				if (guard.retryAfterFailure(langText, e, () -> reopenCollapsedLanguageDropdown(landingPage))) {
 					i--; // run the same language again
@@ -474,10 +474,10 @@ public class YtMasterTests extends BaseTest{
 
 
 				landingPage.openSettingsMenu();
-				landingPage.openLanguageList();
 
 
 				guard.passed(langText);
+				guard.prepareNext(langText, () -> landingPage.openLanguageList(), () -> reopenLanguageDropdown(landingPage));
 			} catch (Exception e) {
 				if (guard.retryAfterFailure(langText, e, () -> reopenLanguageDropdown(landingPage))) {
 					i--; // run the same language again
@@ -592,9 +592,9 @@ public class YtMasterTests extends BaseTest{
 
 				landingPage.toggleSettingsMenu();
 
-				landingPage.openLocationList();
 
 				guard.passed(locationText);
+				guard.prepareNext(locationText, () -> landingPage.openLocationList(), () -> reopenLocationDropdown(landingPage));
 			} catch (Exception e) {
 				if (guard.retryAfterFailure(locationText, e, () -> reopenLocationDropdown(landingPage))) {
 					locationIndex--; // run the same location again

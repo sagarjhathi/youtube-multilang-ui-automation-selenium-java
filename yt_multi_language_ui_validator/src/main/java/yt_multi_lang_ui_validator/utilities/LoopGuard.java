@@ -149,6 +149,30 @@ public class LoopGuard {
 		return summary.toString();
 	}
 
+	/**
+	 * Call right after {@link #passed}: gets the page ready for the NEXT item (e.g. opens the language list).
+	 * A failure here is not the fault of the item that just passed, so it is not counted and the item is not
+	 * retried: the problem is logged with a picture, the recovery runs once, and the loop goes on. If the page
+	 * is really broken, the next item fails under its own name. Never throws.
+	 *
+	 * @param passedItem the item that has just passed (used in the log and the picture name)
+	 * @param step       what gets the page ready for the next item
+	 * @param recovery   brings the page back to the state the loop starts from (the loop's own reopen helper)
+	 */
+	public void prepareNext(String passedItem, Recovery step, Recovery recovery) {
+		try {
+			step.run();
+		} catch (Exception e) {
+			log.error("[{}] Could not get the page ready after {}, for the next item | {}", ThreadContext.get("testName"), passedItem, describe(e));
+			ScreenshotUtilUpdated.capture("not-ready-after", passedItem, attempt());
+			try {
+				recovery.run();
+			} catch (Exception recoveryError) {
+				log.error("[{}] could not recover the page after {} | {}", ThreadContext.get("testName"), passedItem, describe(recoveryError));
+			}
+		}
+	}
+
 	/** @return true if the same item should be run again, false to move on to the next one */
 	public boolean retryAfterFailure(String item, Exception e, Recovery recovery) {
 		log.error("[{}] {} failed | {}", ThreadContext.get("testName"), item, describe(e));

@@ -74,7 +74,7 @@ public class ScreenshotUtilUpdated {
 
 	/**
 	 * Takes a picture of the page now and keeps it in the screenshot folder of the running test.
-	 * @param kind    what went wrong: check-failed, failed-before-recovery, recovery-failed, loop-aborted, menu-not-open,
+	 * @param kind    what went wrong: check-failed, failed-before-recovery, recovery-failed, not-ready-after, loop-aborted, menu-not-open,
 	 *                menu-collapse-failed, menu-not-stable, lang-attr-unreadable, test-failed
 	 * @param item    the language or location, or "page" when the problem belongs to no item
 	 * @param attempt 1 = first try, 2 = the retry, 0 = not part of an item loop
