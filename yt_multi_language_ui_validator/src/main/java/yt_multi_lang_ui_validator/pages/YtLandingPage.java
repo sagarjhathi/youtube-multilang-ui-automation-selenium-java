@@ -204,9 +204,10 @@ public class YtLandingPage  extends BasePage{
 
 	public List<WebElement> readLocationRows() {
 		log.info("Fetching the location list ...");
+		long startedAt = System.currentTimeMillis(); // measure only: getText() below is one browser round trip per row
 		List<WebElement>list=safeAct.safeFindElements(locationRows);
 		list.removeIf(el -> el.getText().trim().isEmpty());
-		log.info("Fetched  the location list == "+list);
+		log.info("Fetched the location list, count = " + list.size() + " in " + (System.currentTimeMillis() - startedAt) + " ms");
 		return list;
 
 	}
