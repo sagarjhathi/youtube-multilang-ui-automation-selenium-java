@@ -175,7 +175,7 @@ Machine notes: Windows; no `python`, `jq` or `gh` on the owner's PC; use `curl` 
 | shard | one of 4 parallel CI jobs, one per TestNG group |
 | lost-tests check | `publish` step: all 4 shards sent a report and every test in `YtMasterTests` has a result; shown as a red box on the hub page; never blocks the publish |
 | report hub | the GitHub Pages landing page (`.github/pages/index.html`) with links to the reports |
-| offline checks | the 9 test classes in `offline.xml` and the CI job that runs them first |
+| offline checks | the 13 test classes in `offline.xml` and the CI job that runs them first |
 | health-check switches | manual inputs `check_failed_tests`, `check_lost_shard` that fail things on purpose to prove the gates |
 | CI keys | `masterdata.properties` keys ending in `CI`, used by the nightly run (`IS_CRON=true`) |
 

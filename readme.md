@@ -200,6 +200,8 @@ The framework adapts based on trigger source:
 |-------------|---------|
 | Push / PR | Reduced: first 10 languages and 10 locations (each country-code test checks the first locations of its OWN half of the list: 5 + 5 for a count of 10) |
 | Nightly CRON | Full language & region validation (53 languages, 111 locations) |
+
+A run-size setting that is larger than the list stops the run instead of quietly checking less: with `runForAll...` off, `-DlocationCount=200` against 111 locations throws `Run setting 'locationCount' is 200 but there are only 111 rows (runForAll is off); lower it or turn runForAll on` (the key carries the `CI` suffix on a nightly). The check is skipped when the all-flag is on.
 | Manual / local | Reduced by default; override with `-D` flags (`-DrunForAllLanguages=true -DrunForAllLocations=true` runs everything) |
 
 ---
@@ -230,6 +232,10 @@ language fails (exception)
 - **Fails fast when the run is clearly broken:** the loop aborts after 3 environment failures in a row
   (lost browser session, network error, render time-out) or 5 element/code failures in a row. A passing language
   resets the counts, so one-off glitches never trigger an abort.
+- **Getting ready for the next item is not blamed on the item that passed:** after an item passes, the loop opens
+  the list for the next one through `prepareNext`. If that fails, the log says `Could not get the page ready after X`,
+  a picture is kept, the page is recovered once, and nothing is counted: the next item fails under its own name
+  if the page is really broken.
 - **Readable results:** failures read `Failed at Dansk (also failed on retry) | TimeoutException: ...`, and an
   abort reads `Aborted at ... remaining items not checked`. The report separates real page differences, items
   that could not be checked (and why), and items never reached.
@@ -445,7 +451,7 @@ yt_multi_language_ui_validator/
     │   │   └── log4j2.xml
     │   └── test/java/
     │       ├── tests/           YtMasterTests, plus the offline tests (no browser):
-    │       │                    AcceptedSideMenuTextsTest, CanaryTest, DataIntegrityTest, ScreenshotNamingTest, DetectionTextTest, RetryRuleTest, ReportListenerTest, NewSideMenuLayoutTest, IconOnlyCollapsedMenuTest
+    │       │                    AcceptedSideMenuTextsTest, CanaryTest, DataIntegrityTest, ScreenshotNamingTest, DetectionTextTest, RetryRuleTest, ReportListenerTest, NewSideMenuLayoutTest, IconOnlyCollapsedMenuTest, SideMenuLayoutDecisionTest, SearchBoxLocatorTest, RunSizeLimitTest, PrepareNextTest
     │       ├── retry/           RetryFailedTest, RetryListener
     │       └── runners/         testng.xml, lingua.xml, settings-options.xml, offline.xml
     └── test/resources/
