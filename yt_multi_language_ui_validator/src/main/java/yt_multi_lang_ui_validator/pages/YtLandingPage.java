@@ -139,6 +139,10 @@ public class YtLandingPage  extends BasePage{
 			log.warn("Side menu did not collapse, clicking left ellipses once more");
 			ScreenshotUtilUpdated.capture("menu-collapse-failed", "side menu", 0);
 			safeAct.safeFindElement(sideMenuButton).click();
+			if (!sideMenuCollapsesWithin(3)) {
+				// the collapsed-menu tests would read an expanded menu and fail later with a confusing text difference
+				throw new IllegalStateException("Side menu did not collapse after 2 clicks (the mini menu entries are not displayed)");
+			}
 		}
 	}
 
@@ -185,7 +189,7 @@ public class YtLandingPage  extends BasePage{
 		By locator=By.xpath("//yt-multi-page-menu-section-renderer[@class='style-scope ytd-multi-page-menu-renderer']//yt-formatted-string[@id='label' and text()='" + name + "']");
 		log.info("Looking for language element with name: {}", name);
 		WebElement safeElement = safeAct.safeFindElement(locator);
-		System.out.println(locator);
+		log.info("Language element locator: {}", locator);
 		return safeElement;
 	}
 
