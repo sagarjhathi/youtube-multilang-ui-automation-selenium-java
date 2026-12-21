@@ -451,7 +451,7 @@ yt_multi_language_ui_validator/
     │   │   └── log4j2.xml
     │   └── test/java/
     │       ├── tests/           YtMasterTests, plus the offline tests (no browser):
-    │       │                    AcceptedSideMenuTextsTest, CanaryTest, DataIntegrityTest, ScreenshotNamingTest, DetectionTextTest, RetryRuleTest, ReportListenerTest, NewSideMenuLayoutTest, IconOnlyCollapsedMenuTest, SideMenuLayoutDecisionTest, SearchBoxLocatorTest, RunSizeLimitTest, PrepareNextTest
+    │       │                    AcceptedSideMenuTextsTest, CanaryTest, DataIntegrityTest, ScreenshotNamingTest, DetectionTextTest, RetryRuleTest, ReportListenerTest, NewSideMenuLayoutTest, IconOnlyCollapsedMenuTest, SideMenuLayoutDecisionTest, SearchBoxLocatorTest, RunSizeLimitTest, PrepareNextTest, LocationListSizeTest
     │       ├── retry/           RetryFailedTest, RetryListener
     │       └── runners/         testng.xml, lingua.xml, settings-options.xml, offline.xml
     └── test/resources/
