@@ -9,6 +9,7 @@
       <class name="main.test.java.tests.CanaryTest"/>
       <class name="main.test.java.tests.DataIntegrityTest"/>
       <class name="main.test.java.tests.DetectionTextTest"/>
+      <class name="main.test.java.tests.LocationListSizeTest"/>
       <class name="main.test.java.tests.NewSideMenuLayoutTest"/>
       <class name="main.test.java.tests.IconOnlyCollapsedMenuTest"/>
       <class name="main.test.java.tests.PrepareNextTest"/>

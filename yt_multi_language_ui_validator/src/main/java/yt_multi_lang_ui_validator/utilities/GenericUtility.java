@@ -150,6 +150,27 @@ public class GenericUtility extends BasePage {
 		return new int[] { middle, Math.min(middle + (count - firstHalfCount), totalLocations) };
 	}
 
+	/** True when this run checks ALL locations (runForAllLocations, with the CI suffix on a scheduled run). */
+	public static boolean runForAllLocations() {
+		boolean isCron = Boolean.parseBoolean(System.getenv("IS_CRON"));
+		return ConfigManager.getBoolean("runForAllLocations" + (isCron ? "CI" : ""), false);
+	}
+
+	/**
+	 * A page list with fewer locations than the country sheet, in a run that checks ALL locations, means the list
+	 * did not load fully: the run would check fewer locations and still pass. Pure, so it is tested offline.
+	 * A longer page list is not a problem here (a new location fails on its own row, by name).
+	 *
+	 * @return null when all is well, otherwise the error text
+	 */
+	public static String locationListProblem(boolean runForAll, int sheetCount, int pageCount) {
+		if (runForAll && pageCount < sheetCount) {
+			return "The page lists " + pageCount + " locations but the country sheet has " + sheetCount
+					+ "; the list may not have loaded fully";
+		}
+		return null;
+	}
+
 	/** A count of 0 or less would run no items and the test would pass having checked nothing. */
 	private static void requireAtLeastOne(String key, int count) {
 		if (count < 1) {

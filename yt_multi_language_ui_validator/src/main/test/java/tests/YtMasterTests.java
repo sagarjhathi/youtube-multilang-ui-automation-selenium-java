@@ -54,7 +54,7 @@ public class YtMasterTests extends BaseTest{
 
 			String langText=languages.get(i);
 			try {
-				System.out.println(langText+" lang text from the sheet   "+(i+1));
+				log.info("[{}] {}", ThreadContext.get("testName"), langText+" lang text from the sheet   "+(i+1));
 
 
 
@@ -90,7 +90,7 @@ public class YtMasterTests extends BaseTest{
 				String version=acceptedIndex>=0?acceptedTexts.get(acceptedIndex)[1]:"none of the "+acceptedTexts.size()+" matches";
 
 
-				System.out.println("========="+expectedData+" =====  Expected data from the sheet");
+				log.info("[{}] {}", ThreadContext.get("testName"), "========="+expectedData+" =====  Expected data from the sheet");
 				GenericUtility.logComparison("Side menu", langText, acceptedIndex>=0, actualData.trim().length(), "version: "+version);
 				guard.count(acceptedIndex<0?"unknown version":newLayout?"new layout":acceptedIndex==0?"usual version":"other version");
 				GenericUtility.softAssertEquals(softAssert, guard, langText, actualData.trim(),expectedData.trim(),"Side menu text differs | language="+langText);
@@ -156,7 +156,7 @@ public class YtMasterTests extends BaseTest{
 
 			String langText=languages.get(i);
 			try {
-				System.out.println(langText+" lang text from the sheet   "+(i+1));
+				log.info("[{}] {}", ThreadContext.get("testName"), langText+" lang text from the sheet   "+(i+1));
 
 
 
@@ -174,7 +174,7 @@ public class YtMasterTests extends BaseTest{
 
 				StringBuilder sideMenuItems=new StringBuilder();
 				for(int sideMenuItem=0;sideMenuItem<listOfSideMenu.size();sideMenuItem++) {
-					System.out.println(listOfSideMenu.get(sideMenuItem).getText());
+					log.info("[{}] {}", ThreadContext.get("testName"), listOfSideMenu.get(sideMenuItem).getText());
 					sideMenuItems.append(listOfSideMenu.get(sideMenuItem).getText());
 					if(sideMenuItem!=listOfSideMenu.size()-1) {
 						sideMenuItems.append(" ");
@@ -193,8 +193,8 @@ public class YtMasterTests extends BaseTest{
 				String expectedLanguageAttribute=Canary.canary(DataSheets.expectedAttribute().get(langText).get("Expected Attribute"), i, 2);
 				String detectedLanguageAttribute=genericUtility.readHtmlLang();
 
-				System.out.println("ApplicableLanguage  "+applicableLanguage+"     "+"Detected Language   "+detectedLanguage+"  "+"Expected Language  "+expectedLanguage);
-				System.out.println("ApplicableLanguage  "+applicableLanguage+"     "+"Detected Language attribute   "+detectedLanguageAttribute+"  "+"Expected Language attribute "+expectedLanguageAttribute);
+				log.info("[{}] {}", ThreadContext.get("testName"), "ApplicableLanguage  "+applicableLanguage+"     "+"Detected Language   "+detectedLanguage+"  "+"Expected Language  "+expectedLanguage);
+				log.info("[{}] {}", ThreadContext.get("testName"), "ApplicableLanguage  "+applicableLanguage+"     "+"Detected Language attribute   "+detectedLanguageAttribute+"  "+"Expected Language attribute "+expectedLanguageAttribute);
 
 				log.info("[{}] ApplicableLanguage==  "+applicableLanguage+"     "+"Detected Language ==  "+detectedLanguage+"  "+"Expected Language == "+expectedLanguage, ThreadContext.get("testName"));
 
@@ -259,7 +259,7 @@ public class YtMasterTests extends BaseTest{
 
 			String langText=languages.get(i);
 			try {
-				System.out.println(langText+"    "+(i+1));
+				log.info("[{}] {}", ThreadContext.get("testName"), langText+"    "+(i+1));
 
 
 				landingPage.languageEntry(langText).click();
@@ -273,7 +273,7 @@ public class YtMasterTests extends BaseTest{
 				// an icon-only mini menu (no drawn text) has its own expected column; the words come from the entries' aria-label
 				boolean iconOnly=landingPage.isCollapsedMenuIconOnly(listOfSideMenu);
 				String actualData=landingPage.collapsedMenuText(listOfSideMenu);
-				System.out.println(actualData);
+				log.info("[{}] {}", ThreadContext.get("testName"), actualData);
 
 				// the sheet text may list alternative words as {usual || other}; the page must equal one of the versions
 				String baseText =	Canary.canary(DataSheets.sideMenuCollapsed().get(langText).get(iconOnly?"Expected Text New Layout":"Expected Text"), i, 0);
@@ -359,7 +359,7 @@ public class YtMasterTests extends BaseTest{
 
 			String langText=languages.get(i);
 			try {
-				System.out.println(langText+"    "+(i+1));
+				log.info("[{}] {}", ThreadContext.get("testName"), langText+"    "+(i+1));
 
 
 				landingPage.languageEntry(langText).click();
@@ -371,7 +371,7 @@ public class YtMasterTests extends BaseTest{
 				List<WebElement> listOfSideMenu=landingPage.readCollapsedSideMenuEntries();
 
 				String sideMenuItems=landingPage.collapsedMenuText(listOfSideMenu);
-				System.out.println(sideMenuItems);
+				log.info("[{}] {}", ThreadContext.get("testName"), sideMenuItems);
 
 
 
@@ -386,8 +386,8 @@ public class YtMasterTests extends BaseTest{
 
 				String detectedLanguageAttribute=genericUtility.readHtmlLang();
 
-				System.out.println("ApplicableLanguage  "+applicableLanguage+"     "+"Detected Language   "+detectedLanguage+"  "+"Expected Language  "+expectedLanguage);
-				System.out.println("ApplicableLanguage  "+applicableLanguage+"     "+"Detected Language attribute   "+detectedLanguageAttribute+"  "+"Expected Language attribute "+expectedLanguageAttribute);
+				log.info("[{}] {}", ThreadContext.get("testName"), "ApplicableLanguage  "+applicableLanguage+"     "+"Detected Language   "+detectedLanguage+"  "+"Expected Language  "+expectedLanguage);
+				log.info("[{}] {}", ThreadContext.get("testName"), "ApplicableLanguage  "+applicableLanguage+"     "+"Detected Language attribute   "+detectedLanguageAttribute+"  "+"Expected Language attribute "+expectedLanguageAttribute);
 
 
 
@@ -447,7 +447,7 @@ public class YtMasterTests extends BaseTest{
 
 			String langText=languages.get(i);
 			try {
-				System.out.println(langText+"    "+(i+1));
+				log.info("[{}] {}", ThreadContext.get("testName"), langText+"    "+(i+1));
 
 
 				landingPage.languageEntry(langText).click();
@@ -467,8 +467,8 @@ public class YtMasterTests extends BaseTest{
 				String expectedLanguageAttribute=Canary.canary(DataSheets.expectedAttribute().get(Canary.canary(langText, i, 4)).get("Expected Attribute"), i, 2);
 				String detectedLanguageAttribute=genericUtility.readHtmlLang();
 
-				System.out.println("ApplicableLanguage  "+applicableLanguage+"     "+"Detected Language   "+detectedLanguage+"  "+"Expected Language  "+expectedLanguage);
-				System.out.println("ApplicableLanguage  "+applicableLanguage+"     "+"Detected Language attribute   "+detectedLanguageAttribute+"  "+"Expected Language attribute "+expectedLanguageAttribute);
+				log.info("[{}] {}", ThreadContext.get("testName"), "ApplicableLanguage  "+applicableLanguage+"     "+"Detected Language   "+detectedLanguage+"  "+"Expected Language  "+expectedLanguage);
+				log.info("[{}] {}", ThreadContext.get("testName"), "ApplicableLanguage  "+applicableLanguage+"     "+"Detected Language attribute   "+detectedLanguageAttribute+"  "+"Expected Language attribute "+expectedLanguageAttribute);
 
 				genericUtility.assertLanguageDetectedAndAttributeMatch(softAssert, guard, langText, detectedLanguage, expectedLanguage, detectedLanguageAttribute, expectedLanguageAttribute, false, false);
 
@@ -529,6 +529,10 @@ public class YtMasterTests extends BaseTest{
 		List<WebElement> locationRows=landingPage.readLocationRows();
 		int locationListSize=locationRows.size();
 		int sheetCount=DataSheets.countries().size();
+		String listProblem=GenericUtility.locationListProblem(GenericUtility.runForAllLocations(), sheetCount, locationListSize);
+		if(listProblem!=null) {
+			throw new IllegalStateException(listProblem);
+		}
 		if(sheetCount!=locationListSize) {
 			log.warn("[{}] Country sheet has {} rows but the page lists {} locations", ThreadContext.get("testName"), sheetCount, locationListSize);
 		}
@@ -562,7 +566,7 @@ public class YtMasterTests extends BaseTest{
 				locationText = locationRows.get(locationIndex).getText();
 
 
-				System.out.println(locationText+"    "+locationIndex);
+				log.info("[{}] {}", ThreadContext.get("testName"), locationText+"    "+locationIndex);
 
 
 
@@ -580,7 +584,7 @@ public class YtMasterTests extends BaseTest{
 				String expectedCountryCode=Canary.canary(Canary.canary(sheetCountryCode, locationIndex-start, 0), locationIndex-start, 1);
 				String detectedCountryCode=landingPage.readCountryCode();
 
-				System.out.println("applicable location is ==  "+applicableLocation+" Expected location  =="+expectedCountryCode+"  detected country code"+detectedCountryCode);
+				log.info("[{}] {}", ThreadContext.get("testName"), "applicable location is ==  "+applicableLocation+" Expected location  =="+expectedCountryCode+"  detected country code"+detectedCountryCode);
 				boolean codeMatches=java.util.Objects.equals(detectedCountryCode, expectedCountryCode);
 				GenericUtility.logComparison("Country code", locationText, codeMatches, detectedCountryCode==null ? 0 : detectedCountryCode.length(), "code: '"+detectedCountryCode+"'");
 				GenericUtility.softAssertEquals(softAssert, guard, locationText, detectedCountryCode, expectedCountryCode,"Country code differs | location="+locationText);
@@ -643,7 +647,7 @@ public class YtMasterTests extends BaseTest{
 				landingPage.openLanguageList();
 
 
-				System.out.println(langText+"    "+(i+1));
+				log.info("[{}] {}", ThreadContext.get("testName"), langText+"    "+(i+1));
 
 
 				genericUtility.smoothScrollToElement(landingPage.languageEntryLocator(langText));
@@ -728,7 +732,7 @@ public class YtMasterTests extends BaseTest{
 				landingPage.openLanguageList();
 
 
-				System.out.println(langText+"    "+(i+1));
+				log.info("[{}] {}", ThreadContext.get("testName"), langText+"    "+(i+1));
 
 
 				landingPage.languageEntry(langText).click();	
@@ -755,8 +759,8 @@ public class YtMasterTests extends BaseTest{
 				String expectedLanguageAttribute=Canary.canary(DataSheets.expectedAttribute().get(langText).get("Expected Attribute"), i, 2);
 				String detectedLanguageAttribute=genericUtility.readHtmlLang();
 
-				System.out.println("ApplicableLanguage  "+applicableLanguage+"     "+"Detected Language   "+detectedLanguage+"  "+"Expected Language  "+expectedLanguage);
-				System.out.println("ApplicableLanguage  "+applicableLanguage+"     "+"Detected Language attribute   "+detectedLanguageAttribute+"  "+"Expected Language attribute "+expectedLanguageAttribute);
+				log.info("[{}] {}", ThreadContext.get("testName"), "ApplicableLanguage  "+applicableLanguage+"     "+"Detected Language   "+detectedLanguage+"  "+"Expected Language  "+expectedLanguage);
+				log.info("[{}] {}", ThreadContext.get("testName"), "ApplicableLanguage  "+applicableLanguage+"     "+"Detected Language attribute   "+detectedLanguageAttribute+"  "+"Expected Language attribute "+expectedLanguageAttribute);
 
 				genericUtility.assertLanguageDetectedAndAttributeMatch(softAssert, guard, langText, detectedLanguage, expectedLanguage, detectedLanguageAttribute, expectedLanguageAttribute, false, false);
 
