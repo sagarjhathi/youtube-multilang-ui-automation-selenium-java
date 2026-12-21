@@ -45,7 +45,6 @@ public class WaitUtility extends BasePage {
 	 	    	   driver.navigate().refresh();
 	 	    	   
 	 	    	   log.info("[{}] Refreshing the page catch section", ThreadContext.get("testName"));
-	 	    	   System.out.println("Refreshing the page to avoid longer loading of pages");
 	 	       }
 	        }
 	       

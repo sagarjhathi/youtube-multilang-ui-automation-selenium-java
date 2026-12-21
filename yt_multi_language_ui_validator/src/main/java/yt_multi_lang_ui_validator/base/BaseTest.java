@@ -5,16 +5,20 @@ import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import java.util.Arrays;
 
+import org.apache.logging.log4j.Logger;
 import org.apache.logging.log4j.ThreadContext;
 import org.testng.ITestResult;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.BeforeSuite;
 import main.java.yt_multi_lang_ui_validator.driverManager.DriverManager;
+import main.java.yt_multi_lang_ui_validator.logger.LoggerUtility;
 import main.java.yt_multi_lang_ui_validator.pathManager.PathManager;
 import main.java.yt_multi_lang_ui_validator.reporting.ReportManager;
 
 public class BaseTest {
+
+	private static final Logger log = LoggerUtility.getLogger(BaseTest.class);
 	
 	
 	  
@@ -27,7 +31,6 @@ public class BaseTest {
 	      String runPath= System.getProperty("user.dir")
 	              + File.separator + "run_" + timestamp;
 	      
-	      System.out.println(runPath+"    RUN PATH HERE FOR TESTING");
 	      
 	      
 		  PathManager.setRunFolderPath(runPath);
@@ -47,7 +50,6 @@ public class BaseTest {
 
 	      String baseName = result.getMethod().getMethodName();
 	      
-	      System.out.println(baseName+"  =======  BASE NAME HERE ");
 	      String params = Arrays.toString(result.getParameters())
 	              .replaceAll("[\\[\\] ]", "")
 	              .replace(",", "_");
@@ -83,10 +85,9 @@ public class BaseTest {
 	  public void afterTest(ITestResult result) {
 		  
 	      String testName = ThreadContext.get("testName");
-	      System.out.println(testName+"    checking the test name being null");
 	      	      
-	      System.out.println("Looking logs in: " + PathManager.getLogPath(testName));
-	      System.out.println("Looking screenshots in: " + PathManager.getScreenshotPath(testName));
+	      log.info("[{}] Looking logs in: {}", testName, PathManager.getLogPath(testName));
+	      log.info("[{}] Looking screenshots in: {}", testName, PathManager.getScreenshotPath(testName));
 	     
 	      
 	      ThreadContext.clearAll();

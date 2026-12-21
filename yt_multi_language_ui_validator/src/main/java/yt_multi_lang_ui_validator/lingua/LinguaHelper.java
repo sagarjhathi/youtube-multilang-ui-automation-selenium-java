@@ -112,7 +112,6 @@ public class LinguaHelper {
 	                     "========================================",
 	                     detected.name(), cleanText);
 
-	            System.out.println(detected.name()+"    Detected.name();");
 	            return detected.name();
 
 	        } catch (Exception e) {
