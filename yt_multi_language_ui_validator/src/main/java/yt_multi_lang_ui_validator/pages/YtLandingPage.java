@@ -37,7 +37,9 @@ public class YtLandingPage  extends BasePage{
 
 	public By sideMenuButton=By.xpath("//ytd-topbar-logo-renderer[@id='logo']/preceding-sibling::*[@id='guide-button']");
 
-	public By searchBox=By.xpath("//input[@class='ytSearchboxComponentInput yt-searchbox-input title']");
+	/** The usual search box (an input), or the newer one (a textarea with an "Ask YouTube" button). The input part is unchanged on purpose. */
+	public static final String SEARCH_BOX_XPATH="//input[@class='ytSearchboxComponentInput yt-searchbox-input title'] | //textarea[contains(@class,'ytSearchboxComponentInput') and contains(@class,'yt-searchbox-input')]";
+	public By searchBox=By.xpath(SEARCH_BOX_XPATH);
 
 	public By countryCodeLabel=By.xpath("(//span[@id='country-code'])[1]");
 
@@ -209,9 +211,52 @@ public class YtLandingPage  extends BasePage{
 
 	}
 
-	/** True when YouTube shows the new side menu: a folded "More" group after Home, Shorts and Subscriptions. */
+	/** The two side menus YouTube shows, or UNKNOWN while the page has not drawn enough to tell them apart. */
+	public enum SideMenuLayout { NEW, USUAL, UNKNOWN }
+
+	/** Entries the new menu shows before its More group is opened (Home, Shorts, Subscriptions); the usual menu has more. */
+	private static final int NEW_MENU_ENTRIES_BEFORE_MORE = 3;
+	private static final long LAYOUT_WAIT_MS = 8000;
+	private static final long LAYOUT_POLL_MS = 250;
+
+	/**
+	 * Decides the layout from what the page shows right now. A positive sign is needed for each answer:
+	 * the More row means NEW; more than 3 entries without it means USUAL; anything less is UNKNOWN (not drawn yet),
+	 * never a guess of "usual" (a half-drawn new menu has only the 3 common entries).
+	 */
+	public static SideMenuLayout decideLayout(boolean moreRowPresent, int usualEntryCount) {
+		if (moreRowPresent) {
+			return SideMenuLayout.NEW;
+		}
+		return usualEntryCount > NEW_MENU_ENTRIES_BEFORE_MORE ? SideMenuLayout.USUAL : SideMenuLayout.UNKNOWN;
+	}
+
+	/**
+	 * True when YouTube shows the new side menu: a folded "More" group after Home, Shorts and Subscriptions.
+	 * Waits (up to 8 s, asks again every 250 ms) until the page shows a sign of one of the two menus; a menu that is
+	 * already drawn is answered at once. Throws when it is still unclear, so the loop retries the item.
+	 */
 	public boolean isNewSideMenuLayout() {
-		return !driver.findElements(moreGroupHeader).isEmpty();
+		long deadline = System.currentTimeMillis() + LAYOUT_WAIT_MS;
+		int entries;
+		while (true) {
+			entries = driver.findElements(expandedSideMenuEntries).size();
+			SideMenuLayout layout = decideLayout(!driver.findElements(moreGroupHeader).isEmpty(), entries);
+			if (layout != SideMenuLayout.UNKNOWN) {
+				return layout == SideMenuLayout.NEW;
+			}
+			if (System.currentTimeMillis() >= deadline) {
+				break;
+			}
+			try {
+				Thread.sleep(LAYOUT_POLL_MS);
+			} catch (InterruptedException e) {
+				Thread.currentThread().interrupt();
+				break;
+			}
+		}
+		throw new IllegalStateException("Could not tell the side menu layout: after " + LAYOUT_WAIT_MS + " ms there is no More row and the usual menu has "
+				+ entries + " entries (" + NEW_MENU_ENTRIES_BEFORE_MORE + " or less) | page=" + driver.getCurrentUrl());
 	}
 
 	public List<WebElement> readExpandedSideMenuEntries() throws InterruptedException{
