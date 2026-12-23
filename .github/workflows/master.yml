@@ -38,7 +38,7 @@ on:
         type: boolean
         default: false
   schedule:
-    - cron: "13 20 * * *"   # 01:43 AM IST daily (20:13 UTC the evening before: an odd minute, off the busy :00/:15/:30/:45 minutes)
+    - cron: "37 20 * * *"   # 02:07 AM IST daily (20:37 UTC the evening before: an odd minute, off the busy :00/:15/:30/:45 minutes)
 
 permissions:
   contents: write   # publish pushes the reports to the gh-pages branch
